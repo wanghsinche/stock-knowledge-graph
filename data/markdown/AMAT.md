@@ -3,8 +3,8 @@ ticker: AMAT
 company: Applied Materials, Inc.
 sector: Technology
 industry: Semiconductor Equipment & Materials
-extracted_at: 2026-11-27 23:52:59
-last_updated: 2026-11-27
+extracted_at: 2026-12-01 06:22:38
+last_updated: 2026-12-01
 ---
 
 # AMAT - Applied Materials, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-11-27
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductor Equipment & Materials
-- **提取时间**: 2026-11-27 23:52:59
+- **提取时间**: 2026-12-01 06:22:38
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Applied Materials, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Applied_Materials)
-- [Applied Materials, Inc. suppliers manufacturers](https://www.appliedmaterials.com/)
+- [Applied Materials, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/ASM_International)
 
 ## 元数据
 
-- **更新日期**: 2026-11-27
+- **更新日期**: 2026-12-01

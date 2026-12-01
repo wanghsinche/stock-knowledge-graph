@@ -3,8 +3,8 @@ ticker: GOOGL
 company: Alphabet Inc.
 sector: Communication Services
 industry: Internet Content & Information
-extracted_at: 2026-11-27 23:50:51
-last_updated: 2026-11-27
+extracted_at: 2026-12-01 06:17:26
+last_updated: 2026-12-01
 ---
 
 # GOOGL - Alphabet Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-11-27
 ## 基本信息
 
 - **所属行业**: Communication Services / Internet Content & Information
-- **提取时间**: 2026-11-27 23:50:51
+- **提取时间**: 2026-12-01 06:17:26
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-11-27
+- **更新日期**: 2026-12-01
