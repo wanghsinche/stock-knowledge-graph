@@ -3,8 +3,8 @@ ticker: ADI
 company: Analog Devices, Inc.
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-01 06:23:04
-last_updated: 2026-12-01
+extracted_at: 2026-12-02 13:28:27
+last_updated: 2026-12-02
 ---
 
 # ADI - Analog Devices, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-01
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-01 06:23:04
+- **提取时间**: 2026-12-02 13:28:27
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Analog Devices, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Analog_Devices)
 - [Analog Devices, Inc. suppliers manufacturers](https://www.analog.com/)
+- [Analog Devices, Inc. suppliers manufacturers](https://www.linkedin.com/company/analog-devices)
 
 ## 元数据
 
-- **更新日期**: 2026-12-01
+- **更新日期**: 2026-12-02

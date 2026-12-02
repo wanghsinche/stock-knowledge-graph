@@ -3,8 +3,8 @@ ticker: CRWV
 company: CoreWeave, Inc.
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-01 06:23:15
-last_updated: 2026-12-01
+extracted_at: 2026-12-02 13:26:30
+last_updated: 2026-12-02
 ---
 
 # CRWV - CoreWeave, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-01
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-01 06:23:15
+- **提取时间**: 2026-12-02 13:26:30
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [CoreWeave, Inc. suppliers manufacturers](https://oninvest.com/article/nebius-i-coreweave-mogut-isklyuchit-iz-indeksa-nasdaq-100-gurufocus)
-- [CoreWeave, Inc. suppliers manufacturers](https://panjiva.com/search)
+- [CoreWeave, Inc. suppliers manufacturers](https://www.coreweave.com/)
+- [CoreWeave, Inc. suppliers manufacturers](https://finance.yahoo.com/quote/CRWV/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-01
+- **更新日期**: 2026-12-02
