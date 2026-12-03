@@ -3,8 +3,8 @@ ticker: INTC
 company: Intel Corporation
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-02 13:23:53
-last_updated: 2026-12-02
+extracted_at: 2026-12-03 17:40:33
+last_updated: 2026-12-03
 ---
 
 # INTC - Intel Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-02
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-02 13:23:53
+- **提取时间**: 2026-12-03 17:40:33
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Intel Corporation suppliers manufacturers](https://www.bechtel.com/press-releases/bechtel-to-build-intels-semiconductor-manufacturing-facilities-in-ohio/)
-- [Intel Corporation suppliers manufacturers](https://www.alibaba.com/)
+- [Intel Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/List_of_Intel_manufacturing_sites)
+- [Intel Corporation suppliers manufacturers](https://www.intel.com/content/www/us/en/supplier/overview.html)
 
 ## 元数据
 
-- **更新日期**: 2026-12-02
+- **更新日期**: 2026-12-03

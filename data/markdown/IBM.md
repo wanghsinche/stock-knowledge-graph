@@ -3,8 +3,8 @@ ticker: IBM
 company: International Business Machines Corporation
 sector: Technology
 industry: Information Technology Services
-extracted_at: 2026-10-22 19:42:03
-last_updated: 2026-10-22
+extracted_at: 2026-12-03 17:41:48
+last_updated: 2026-12-03
 ---
 
 # IBM - International Business Machines Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-10-22
 ## 基本信息
 
 - **所属行业**: Technology / Information Technology Services
-- **提取时间**: 2026-10-22 19:42:03
+- **提取时间**: 2026-12-03 17:41:48
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [International Business Machines Corporation suppliers manufacturers](https://seekingalpha.com/symbol/IBM)
-- [International Business Machines Corporation suppliers manufacturers](https://fccid.io/ANO0234)
+- [International Business Machines Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/IBM)
+- [International Business Machines Corporation suppliers manufacturers](https://www.allbiz.com/business/international-business-machines_4320H-520-799-2783)
 
 ## 元数据
 
-- **更新日期**: 2026-10-22
+- **更新日期**: 2026-12-03

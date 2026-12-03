@@ -3,8 +3,8 @@ ticker: INSM
 company: Insmed Incorporated
 sector: Healthcare
 industry: Biotechnology
-extracted_at: 2026-11-27 23:55:57
-last_updated: 2026-11-27
+extracted_at: 2026-12-03 17:44:43
+last_updated: 2026-12-03
 ---
 
 # INSM - Insmed Incorporated
@@ -12,7 +12,7 @@ last_updated: 2026-11-27
 ## 基本信息
 
 - **所属行业**: Healthcare / Biotechnology
-- **提取时间**: 2026-11-27 23:55:57
+- **提取时间**: 2026-12-03 17:44:43
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
+- [Insmed Incorporated suppliers manufacturers](https://insmed.com/company/)
 - [Insmed Incorporated suppliers manufacturers](https://tracxn.com/d/companies/insmed/__jkNW_h7wJm9Ck-9GTfnDYyUIcgKW_bG72WtwYEfZfqw)
-- [Insmed Incorporated suppliers manufacturers](https://investor.insmed.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-11-27
+- **更新日期**: 2026-12-03

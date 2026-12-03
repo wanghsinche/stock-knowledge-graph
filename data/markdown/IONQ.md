@@ -3,8 +3,8 @@ ticker: IONQ
 company: IonQ, Inc.
 sector: Technology
 industry: Computer Hardware
-extracted_at: 2026-09-25 19:46:47
-last_updated: 2026-09-25
+extracted_at: 2026-12-03 17:42:03
+last_updated: 2026-12-03
 ---
 
 # IONQ - IonQ, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-09-25
 ## 基本信息
 
 - **所属行业**: Technology / Computer Hardware
-- **提取时间**: 2026-09-25 19:46:47
+- **提取时间**: 2026-12-03 17:42:03
 
 ## 产业链关系
 
@@ -30,10 +30,10 @@ _暂无数据_
 
 ## 数据来源
 
-- [IonQ](https://en.wikipedia.org/wiki/IonQ,_Inc.)
-- [IonQ, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/IonQ)
-- [IonQ, Inc. suppliers manufacturers](https://www.ionq.com/blog/ionq-and-leading-global-automotive-manufacturer-collaborate-to-advance)
+- 
+- [IonQ, Inc. suppliers manufacturers](https://www.ionq.com/)
+- [IonQ, Inc. suppliers manufacturers](https://www.tradingview.com/symbols/NYSE-IONQ/)
 
 ## 元数据
 
-- **更新日期**: 2026-09-25
+- **更新日期**: 2026-12-03

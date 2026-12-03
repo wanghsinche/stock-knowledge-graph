@@ -3,8 +3,8 @@ ticker: IREN
 company: IREN Limited
 sector: Financial Services
 industry: Capital Markets
-extracted_at: 2026-11-11 22:26:34
-last_updated: 2026-11-11
+extracted_at: 2026-12-03 17:45:39
+last_updated: 2026-12-03
 ---
 
 # IREN - IREN Limited
@@ -12,7 +12,7 @@ last_updated: 2026-11-11
 ## 基本信息
 
 - **所属行业**: Financial Services / Capital Markets
-- **提取时间**: 2026-11-11 22:26:34
+- **提取时间**: 2026-12-03 17:45:39
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
+- [IREN Limited suppliers manufacturers](https://chainsifter.com/chain/IREN)
 - [IREN Limited suppliers manufacturers](https://www.iren.com/)
-- [IREN Limited suppliers manufacturers](https://iren.com/legal/supplier-code-of-conduct)
 
 ## 元数据
 
-- **更新日期**: 2026-11-11
+- **更新日期**: 2026-12-03
