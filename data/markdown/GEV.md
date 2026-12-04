@@ -3,8 +3,8 @@ ticker: GEV
 company: GE Vernova Inc.
 sector: Industrials
 industry: Specialty Industrial Machinery
-extracted_at: 2026-12-03 17:43:26
-last_updated: 2026-12-03
+extracted_at: 2026-12-04 22:55:23
+last_updated: 2026-12-04
 ---
 
 # GEV - GE Vernova Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-03
 ## 基本信息
 
 - **所属行业**: Industrials / Specialty Industrial Machinery
-- **提取时间**: 2026-12-03 17:43:26
+- **提取时间**: 2026-12-04 22:55:23
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [GE Vernova Inc. suppliers manufacturers](https://www.gevernova.com/)
-- [GE Vernova Inc. suppliers manufacturers](https://www.linkedin.com/company/gevernova)
+- [GE Vernova Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/GE_Vernova)
+- [GE Vernova Inc. suppliers manufacturers](https://ru.wikipedia.org/wiki/GE_Vernova)
 
 ## 元数据
 
-- **更新日期**: 2026-12-03
+- **更新日期**: 2026-12-04

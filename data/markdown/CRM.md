@@ -3,8 +3,8 @@ ticker: CRM
 company: Salesforce, Inc.
 sector: Technology
 industry: Software - Application
-extracted_at: 2026-12-03 17:41:06
-last_updated: 2026-12-03
+extracted_at: 2026-12-04 22:57:54
+last_updated: 2026-12-04
 ---
 
 # CRM - Salesforce, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-03
 ## 基本信息
 
 - **所属行业**: Technology / Software - Application
-- **提取时间**: 2026-12-03 17:41:06
+- **提取时间**: 2026-12-04 22:57:54
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Salesforce, Inc. suppliers manufacturers](https://csimarket.com/stocks/CRM-Suppliers)
-- [Salesforce, Inc. suppliers manufacturers](https://www.linkedin.com/company/salesforce)
+- [Salesforce, Inc. suppliers manufacturers](https://tr.wikipedia.org/wiki/Salesforce)
+- [Salesforce, Inc. suppliers manufacturers](https://www.informatica.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-03
+- **更新日期**: 2026-12-04

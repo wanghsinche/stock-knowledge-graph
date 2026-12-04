@@ -3,8 +3,8 @@ ticker: NET
 company: Cloudflare, Inc.
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-03 17:41:23
-last_updated: 2026-12-03
+extracted_at: 2026-12-04 22:56:09
+last_updated: 2026-12-04
 ---
 
 # NET - Cloudflare, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-03
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-03 17:41:23
+- **提取时间**: 2026-12-04 22:56:09
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Cloudflare, Inc. suppliers manufacturers](https://csimarket.com/stocks/NET-Suppliers)
-- [Cloudflare, Inc. suppliers manufacturers](https://dash.cloudflare.com/)
+- [Cloudflare, Inc. suppliers manufacturers](https://www.cloudflare.com/partners/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-03
+- **更新日期**: 2026-12-04

@@ -3,8 +3,8 @@ ticker: MU
 company: Micron Technology, Inc.
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-03 17:38:39
-last_updated: 2026-12-03
+extracted_at: 2026-12-04 22:53:09
+last_updated: 2026-12-04
 ---
 
 # MU - Micron Technology, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-03
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-03 17:38:39
+- **提取时间**: 2026-12-04 22:53:09
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Micron Technology, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Micron_Technology)
-- [Micron Technology, Inc. suppliers manufacturers](https://finance.yahoo.com/quote/MU/)
+- [Micron Technology, Inc. suppliers manufacturers](https://www.micron.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-03
+- **更新日期**: 2026-12-04

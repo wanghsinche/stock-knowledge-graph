@@ -3,8 +3,8 @@ ticker: V
 company: Visa Inc.
 sector: Financial Services
 industry: Credit Services
-extracted_at: 2026-12-03 17:44:18
-last_updated: 2026-12-03
+extracted_at: 2026-12-04 22:57:20
+last_updated: 2026-12-04
 ---
 
 # V - Visa Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-03
 ## 基本信息
 
 - **所属行业**: Financial Services / Credit Services
-- **提取时间**: 2026-12-03 17:44:18
+- **提取时间**: 2026-12-04 22:57:20
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Visa Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Visa_Inc.)
-- [Visa Inc. suppliers manufacturers](https://csimarket.com/stocks/V-Suppliers)
+- [Visa Inc. suppliers manufacturers](https://www.visa.com/en-us/company/suppliers)
+- [Visa Inc. suppliers manufacturers](https://www.visa.com/splisting/searchGrsp.do)
 
 ## 元数据
 
-- **更新日期**: 2026-12-03
+- **更新日期**: 2026-12-04

@@ -3,8 +3,8 @@ ticker: STX
 company: Seagate Technology Holdings plc
 sector: Technology
 industry: Computer Hardware
-extracted_at: 2026-12-03 17:44:01
-last_updated: 2026-12-03
+extracted_at: 2026-12-04 22:57:07
+last_updated: 2026-12-04
 ---
 
 # STX - Seagate Technology Holdings plc
@@ -12,7 +12,7 @@ last_updated: 2026-12-03
 ## 基本信息
 
 - **所属行业**: Technology / Computer Hardware
-- **提取时间**: 2026-12-03 17:44:01
+- **提取时间**: 2026-12-04 22:57:07
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Seagate Technology Holdings plc suppliers manufacturers](https://www.seagate.com/)
 - [Seagate Technology Holdings plc suppliers manufacturers](https://www.marketwatch.com/investing/stock/stx)
+- [Seagate Technology Holdings plc suppliers manufacturers](https://ru.investing.com/equities/seagate-technology)
 
 ## 元数据
 
-- **更新日期**: 2026-12-03
+- **更新日期**: 2026-12-04

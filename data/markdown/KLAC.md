@@ -3,8 +3,8 @@ ticker: KLAC
 company: KLA Corporation
 sector: Technology
 industry: Semiconductor Equipment & Materials
-extracted_at: 2026-11-27 23:54:41
-last_updated: 2026-11-27
+extracted_at: 2026-12-04 22:57:27
+last_updated: 2026-12-04
 ---
 
 # KLAC - KLA Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-11-27
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductor Equipment & Materials
-- **提取时间**: 2026-11-27 23:54:41
+- **提取时间**: 2026-12-04 22:57:27
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [KLA Corporation suppliers manufacturers](https://csimarket.com/stocks/KLAC-Suppliers)
+- [KLA Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/KLA_Corporation)
 - [KLA Corporation suppliers manufacturers](https://www.kla.com/company/supplier)
 
 ## 元数据
 
-- **更新日期**: 2026-11-27
+- **更新日期**: 2026-12-04
