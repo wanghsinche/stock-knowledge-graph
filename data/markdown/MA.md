@@ -3,8 +3,8 @@ ticker: MA
 company: Mastercard Incorporated
 sector: Financial Services
 industry: Credit Services
-extracted_at: 2026-12-01 06:22:29
-last_updated: 2026-12-01
+extracted_at: 2026-12-08 04:48:55
+last_updated: 2026-12-08
 ---
 
 # MA - Mastercard Incorporated
@@ -12,7 +12,7 @@ last_updated: 2026-12-01
 ## 基本信息
 
 - **所属行业**: Financial Services / Credit Services
-- **提取时间**: 2026-12-01 06:22:29
+- **提取时间**: 2026-12-08 04:48:55
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
+- [Mastercard Incorporated suppliers manufacturers](https://ru.wikipedia.org/wiki/Mastercard)
 - [Mastercard Incorporated suppliers manufacturers](https://en.wikipedia.org/wiki/Mastercard)
-- [Mastercard Incorporated suppliers manufacturers](https://finance.yahoo.com/quote/MA/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-01
+- **更新日期**: 2026-12-08

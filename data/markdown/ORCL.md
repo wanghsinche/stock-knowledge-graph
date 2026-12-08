@@ -3,8 +3,8 @@ ticker: ORCL
 company: Oracle Corporation
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-04 22:54:36
-last_updated: 2026-12-04
+extracted_at: 2026-12-08 04:45:21
+last_updated: 2026-12-08
 ---
 
 # ORCL - Oracle Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-04
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-04 22:54:36
+- **提取时间**: 2026-12-08 04:45:21
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Oracle Corporation suppliers manufacturers](https://www.oracle.com/corporate/suppliers/)
-- [Oracle Corporation suppliers manufacturers](https://csimarket.com/stocks/ORCL-Suppliers)
+- [Oracle Corporation suppliers manufacturers](https://tr.wikipedia.org/wiki/Oracle)
+- [Oracle Corporation suppliers manufacturers](https://www.britannica.com/money/Oracle-Corporation)
 
 ## 元数据
 
-- **更新日期**: 2026-12-04
+- **更新日期**: 2026-12-08

@@ -3,8 +3,8 @@ ticker: CRWD
 company: CrowdStrike Holdings, Inc.
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-04 22:55:12
-last_updated: 2026-12-04
+extracted_at: 2026-12-08 04:45:37
+last_updated: 2026-12-08
 ---
 
 # CRWD - CrowdStrike Holdings, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-04
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-04 22:55:12
+- **提取时间**: 2026-12-08 04:45:37
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [CrowdStrike Holdings, Inc. suppliers manufacturers](/url?opi=89978449&q=CAESkQEBxCJF12Vy6ZjVdeP55OkhFVAbfCTB2hxda110l5UQIRKQihcIHiB3SKGCvtuHrSi6iY1vderI3F0HZvbefOwxGpTLMiM2jl_1R0Tjmq9E76ZJDOToEFh11UbTn9YEkJ8gY-IHM5Fp1_sdLFYg8PHGbxAh1prLErCTZe44K8yqkWWs9422Nwl02eNQnS9scBlA&sa=U&uoh=3&ved=2ahUKEwiLm46k7LqYAxVumSYFHaNwIHwQFnoECAoQAg&usg=AOvVaw3DvEtCFJZzm0-GeVTE-Cb2)
-- [CrowdStrike Holdings, Inc. suppliers manufacturers](/url?opi=89978449&q=CAESaAHEIkXXD1nVtAKZ20kADAkF9e6pKk6B1DgLn5xLBjVL58m3qeSZIN2P2KQ0JHuOaqvSKOvfK8_UVGyo0s5y4OFmGGMZDYXP8v9D1Xedbn0wOLRD8qGCsyazEOyXrpu15wd67LmjGLyt&sa=U&uoh=3&ved=2ahUKEwiLm46k7LqYAxVumSYFHaNwIHwQFnoECAgQAg&usg=AOvVaw1OEIi_IXmjOR_79Ondyzk4)
+- [CrowdStrike Holdings, Inc. suppliers manufacturers](https://www.crowdstrike.com/en-us/about-us/suppliers/)
+- [CrowdStrike Holdings, Inc. suppliers manufacturers](https://www.crowdstrike.com/en-us/about-us/suppliers/doing-business-with-crowdstrike/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-04
+- **更新日期**: 2026-12-08

@@ -3,8 +3,8 @@ ticker: LNG
 company: Cheniere Energy, Inc.
 sector: Energy
 industry: Oil & Gas Midstream
-extracted_at: 2026-03-23 16:54:34
-last_updated: 2026-03-23
+extracted_at: 2026-12-08 04:48:06
+last_updated: 2026-12-08
 ---
 
 # LNG - Cheniere Energy, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-03-23
 ## 基本信息
 
 - **所属行业**: Energy / Oil & Gas Midstream
-- **提取时间**: 2026-03-23 16:54:34
+- **提取时间**: 2026-12-08 04:48:06
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Cheniere Energy, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Cheniere_Energy)
-- [Cheniere Energy, Inc. suppliers manufacturers](https://www.cheniere.com/)
+- [Cheniere Energy, Inc. suppliers manufacturers](https://finance.yahoo.com/quote/LNG/)
 
 ## 元数据
 
-- **更新日期**: 2026-03-23
+- **更新日期**: 2026-12-08

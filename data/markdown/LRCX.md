@@ -3,8 +3,8 @@ ticker: LRCX
 company: Lam Research Corporation
 sector: Technology
 industry: Semiconductor Equipment & Materials
-extracted_at: 2026-12-04 22:57:01
-last_updated: 2026-12-04
+extracted_at: 2026-12-08 04:47:16
+last_updated: 2026-12-08
 ---
 
 # LRCX - Lam Research Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-04
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductor Equipment & Materials
-- **提取时间**: 2026-12-04 22:57:01
+- **提取时间**: 2026-12-08 04:47:16
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Lam Research Corporation suppliers manufacturers](https://www.cnbc.com/quotes/LRCX)
-- [Lam Research Corporation suppliers manufacturers](https://www.zacks.com/research-daily/3037734/top-research-reports-for-chevron-lam-research-blackrock)
+- [Lam Research Corporation suppliers manufacturers](https://danelfin.com/stocks/AMAT-applied-materials-vs-LRCX-lam-research-compare)
 
 ## 元数据
 
-- **更新日期**: 2026-12-04
+- **更新日期**: 2026-12-08
