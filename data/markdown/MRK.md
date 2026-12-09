@@ -3,8 +3,8 @@ ticker: MRK
 company: Merck & Co., Inc.
 sector: Healthcare
 industry: Drug Manufacturers - General
-extracted_at: 2026-12-08 04:48:14
-last_updated: 2026-12-08
+extracted_at: 2026-12-09 01:37:14
+last_updated: 2026-12-09
 ---
 
 # MRK - Merck & Co., Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-08
 ## 基本信息
 
 - **所属行业**: Healthcare / Drug Manufacturers - General
-- **提取时间**: 2026-12-08 04:48:14
+- **提取时间**: 2026-12-09 01:37:14
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Merck & Co., Inc. suppliers manufacturers](https://www.alibaba.com/)
-- [Merck & Co., Inc. suppliers manufacturers](https://www.biospace.com/b-adcock-ingram-b-merck-and-co-inc-in-distribution-deal-in-south-africa)
+- [Merck & Co., Inc. suppliers manufacturers](https://www.merck.com/)
+- [Merck & Co., Inc. suppliers manufacturers](https://www.marketwatch.com/investing/stock/mrk)
 
 ## 元数据
 
-- **更新日期**: 2026-12-08
+- **更新日期**: 2026-12-09

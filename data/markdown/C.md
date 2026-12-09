@@ -3,8 +3,8 @@ ticker: C
 company: Citigroup Inc.
 sector: Financial Services
 industry: Banks - Diversified
-extracted_at: 2026-10-13 20:58:25
-last_updated: 2026-10-13
+extracted_at: 2026-12-09 01:34:45
+last_updated: 2026-12-09
 ---
 
 # C - Citigroup Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-10-13
 ## 基本信息
 
 - **所属行业**: Financial Services / Banks - Diversified
-- **提取时间**: 2026-10-13 20:58:25
+- **提取时间**: 2026-12-09 01:34:45
 
 ## 产业链关系
 
@@ -30,10 +30,10 @@ _暂无数据_
 
 ## 数据来源
 
-- [Citigroup](https://en.wikipedia.org/wiki/Citigroup_Inc.)
-- [Citigroup Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Citigroup)
-- [Citigroup Inc. suppliers manufacturers](https://csimarket.com/stocks/at_glance.php?code=C)
+- 
+- [Citigroup Inc. suppliers manufacturers](https://www.citigroup.com/global/suppliers)
+- [Citigroup Inc. suppliers manufacturers](https://csimarket.com/stocks/C-Suppliers)
 
 ## 元数据
 
-- **更新日期**: 2026-10-13
+- **更新日期**: 2026-12-09

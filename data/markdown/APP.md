@@ -3,8 +3,8 @@ ticker: APP
 company: AppLovin Corporation
 sector: Communication Services
 industry: Advertising Agencies
-extracted_at: 2026-12-08 04:46:34
-last_updated: 2026-12-08
+extracted_at: 2026-12-09 01:32:50
+last_updated: 2026-12-09
 ---
 
 # APP - AppLovin Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-08
 ## 基本信息
 
 - **所属行业**: Communication Services / Advertising Agencies
-- **提取时间**: 2026-12-08 04:46:34
+- **提取时间**: 2026-12-09 01:32:50
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [AppLovin Corporation suppliers manufacturers](https://max.applovin.com/)
-- [AppLovin Corporation suppliers manufacturers](https://www.benzinga.com/25/05/45264550/muddy-waters-doubles-down-on-applovin-in-new-short-report-ahead-of-q1-earnings)
+- [AppLovin Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/AppLovin)
+- [AppLovin Corporation suppliers manufacturers](https://finance.yahoo.com/quote/APP/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-08
+- **更新日期**: 2026-12-09

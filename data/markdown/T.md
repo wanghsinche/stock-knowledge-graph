@@ -3,8 +3,8 @@ ticker: T
 company: AT&T Inc.
 sector: Communication Services
 industry: Telecom Services
-extracted_at: 2026-10-23 19:43:23
-last_updated: 2026-10-23
+extracted_at: 2026-12-09 01:36:19
+last_updated: 2026-12-09
 ---
 
 # T - AT&T Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-10-23
 ## 基本信息
 
 - **所属行业**: Communication Services / Telecom Services
-- **提取时间**: 2026-10-23 19:43:23
+- **提取时间**: 2026-12-09 01:36:19
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [AT&T Inc. suppliers manufacturers](https://finance.yahoo.com/quote/T/)
 - [AT&T Inc. suppliers manufacturers](https://www.alibaba.com/)
+- [AT&T Inc. suppliers manufacturers](https://www.finam.ru/quote/batsns/t/)
 
 ## 元数据
 
-- **更新日期**: 2026-10-23
+- **更新日期**: 2026-12-09

@@ -3,8 +3,8 @@ ticker: FTNT
 company: Fortinet, Inc.
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-10-29 20:48:10
-last_updated: 2026-10-29
+extracted_at: 2026-12-09 01:35:31
+last_updated: 2026-12-09
 ---
 
 # FTNT - Fortinet, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-10-29
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-10-29 20:48:10
+- **提取时间**: 2026-12-09 01:35:31
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Fortinet, Inc. suppliers manufacturers](https://csimarket.com/stocks/suppliers_glance.php?code=FTNT)
-- [Fortinet, Inc. suppliers manufacturers](https://4tekgear.com/fortinet-inc-fortigate-70f-smb-protection-fc-10-0070f-879-02-60.html)
+- [Fortinet, Inc. suppliers manufacturers](https://www.fortinet.com/partners/partner-locator)
+- [Fortinet, Inc. suppliers manufacturers](https://www.fortinet.com/partners/partnerships/alliance-partners)
 
 ## 元数据
 
-- **更新日期**: 2026-10-29
+- **更新日期**: 2026-12-09
