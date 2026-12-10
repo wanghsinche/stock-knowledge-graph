@@ -3,8 +3,8 @@ ticker: MOD
 company: Modexus Solutions, Inc.
 sector: Industrials
 industry: Building Products & Equipment
-extracted_at: 2026-12-08 04:48:31
-last_updated: 2026-12-08
+extracted_at: 2026-12-10 06:01:28
+last_updated: 2026-12-10
 ---
 
 # MOD - Modexus Solutions, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-08
 ## 基本信息
 
 - **所属行业**: Industrials / Building Products & Equipment
-- **提取时间**: 2026-12-08 04:48:31
+- **提取时间**: 2026-12-10 06:01:28
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Modexus Solutions, Inc. suppliers manufacturers](https://www.modexussolutions.com/suppliers/)
-- [Modexus Solutions, Inc. suppliers manufacturers](https://www.modexussolutions.com/business-directory/)
+- [Modexus Solutions, Inc. suppliers manufacturers](https://www.modexussolutions.com/)
+- [Modexus Solutions, Inc. suppliers manufacturers](https://finance.yahoo.com/quote/MOD/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-08
+- **更新日期**: 2026-12-10

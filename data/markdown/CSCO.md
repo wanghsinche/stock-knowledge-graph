@@ -3,8 +3,8 @@ ticker: CSCO
 company: Cisco Systems, Inc.
 sector: Technology
 industry: Communication Equipment
-extracted_at: 2026-12-09 01:32:59
-last_updated: 2026-12-09
+extracted_at: 2026-12-10 06:01:56
+last_updated: 2026-12-10
 ---
 
 # CSCO - Cisco Systems, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-09
 ## 基本信息
 
 - **所属行业**: Technology / Communication Equipment
-- **提取时间**: 2026-12-09 01:32:59
+- **提取时间**: 2026-12-10 06:01:56
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Cisco Systems, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Cisco)
+- [Cisco Systems, Inc. suppliers manufacturers](https://ru.wikipedia.org/wiki/Cisco)
 - [Cisco Systems, Inc. suppliers manufacturers](https://www.cisco.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-09
+- **更新日期**: 2026-12-10

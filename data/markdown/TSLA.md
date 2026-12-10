@@ -3,8 +3,8 @@ ticker: TSLA
 company: Tesla, Inc.
 sector: Consumer Cyclical
 industry: Auto Manufacturers
-extracted_at: 2026-12-09 01:31:15
-last_updated: 2026-12-09
+extracted_at: 2026-12-10 06:00:26
+last_updated: 2026-12-10
 ---
 
 # TSLA - Tesla, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-09
 ## 基本信息
 
 - **所属行业**: Consumer Cyclical / Auto Manufacturers
-- **提取时间**: 2026-12-09 01:31:15
+- **提取时间**: 2026-12-10 06:00:26
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Tesla, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Tesla_Energy)
 - [Tesla, Inc. suppliers manufacturers](https://www.tesla.com/)
+- [Tesla, Inc. suppliers manufacturers](https://csimarket.com/stocks/TSLA-Suppliers)
 
 ## 元数据
 
-- **更新日期**: 2026-12-09
+- **更新日期**: 2026-12-10

@@ -3,8 +3,8 @@ ticker: BE
 company: Bloom Energy Corporation
 sector: Industrials
 industry: Electrical Equipment & Parts
-extracted_at: 2026-12-09 01:34:20
-last_updated: 2026-12-09
+extracted_at: 2026-12-10 06:04:04
+last_updated: 2026-12-10
 ---
 
 # BE - Bloom Energy Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-09
 ## 基本信息
 
 - **所属行业**: Industrials / Electrical Equipment & Parts
-- **提取时间**: 2026-12-09 01:34:20
+- **提取时间**: 2026-12-10 06:04:04
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Bloom Energy Corporation suppliers manufacturers](https://www.bloomenergy.com/)
-- [Bloom Energy Corporation suppliers manufacturers](https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project)
+- [Bloom Energy Corporation suppliers manufacturers](https://ca.finance.yahoo.com/quote/BE/?p=BE)
 
 ## 元数据
 
-- **更新日期**: 2026-12-09
+- **更新日期**: 2026-12-10

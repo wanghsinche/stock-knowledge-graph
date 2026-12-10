@@ -3,8 +3,8 @@ ticker: KO
 company: The Coca-Cola Company
 sector: Consumer Defensive
 industry: Beverages - Non-Alcoholic
-extracted_at: 2026-12-08 04:47:58
-last_updated: 2026-12-08
+extracted_at: 2026-12-10 06:05:33
+last_updated: 2026-12-10
 ---
 
 # KO - The Coca-Cola Company
@@ -12,7 +12,7 @@ last_updated: 2026-12-08
 ## 基本信息
 
 - **所属行业**: Consumer Defensive / Beverages - Non-Alcoholic
-- **提取时间**: 2026-12-08 04:47:58
+- **提取时间**: 2026-12-10 06:05:33
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [The Coca-Cola Company suppliers manufacturers](https://cocacolaunited.com/suppliers/)
-- [The Coca-Cola Company suppliers manufacturers](https://www.suppliersmap.com/who-makes/coca-cola)
+- [The Coca-Cola Company suppliers manufacturers](https://www.coca-colacompany.com/about-us)
+- [The Coca-Cola Company suppliers manufacturers](https://www.coca-colacompany.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-08
+- **更新日期**: 2026-12-10

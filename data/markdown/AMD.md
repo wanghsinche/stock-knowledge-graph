@@ -3,8 +3,8 @@ ticker: AMD
 company: Advanced Micro Devices, Inc.
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-09 01:32:13
-last_updated: 2026-12-09
+extracted_at: 2026-12-10 06:00:56
+last_updated: 2026-12-10
 ---
 
 # AMD - Advanced Micro Devices, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-09
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-09 01:32:13
+- **提取时间**: 2026-12-10 06:00:56
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Advanced Micro Devices, Inc. suppliers manufacturers](/go/v1/AUNdTsWawVIxaxivkAGlsWGsBrKmG3xP-W_pjREEgJrHFvbOTxfqlvq7s0HwYYMGuadVnzHJyTemdZS1d9f0tnAVJcr1wFKfV7DFznUa_CzbIDJLKHZPl1cTIeEQsvfbsSde97Njw7PHS3WDHrbWfxhDqgNcdUXSGidMpNuhjN8AHxriP5IiWwm9AC3VePWCvsyTXR0rlDFexaxhDEVKk-koNXqp49GGrlQB0Qk)
-- [Advanced Micro Devices, Inc. suppliers manufacturers](/go/v1/AUNdTsWawVIxaxivkAGlsWGsBrKmG3xP-W_pjREEgcz_iJgJ658UyoCtuz1lN3aZgdmWFBOkgptMZR3A1SXFs3cEruwAmVRv8fBiBL4UpJs3vpY4fnaikVYGlxlKgCgA7hVkZ6YSCo6UBJejI5o4O6yUXonVTGfCmCLiV-xubXeU3GKqYASSF2vQrwDoZUOmKZJ0oKnwAw)
+- [Advanced Micro Devices, Inc. suppliers manufacturers](/url?opi=89978449&q=CAESZgHEIkXXWMbjurJtq8cb4qpa9b3FFvaywCymNKH2UFH2J7q4biGvLl0ifrw41cgoLVO8HK8qJEPAzwXHoZcg6oCkG2s2J0pZEJnoq5LSsmxGSypHxJTgNgYUlYhyIVGWm5_XHZlGpg&sa=U&uoh=3&ved=2ahUKEwjWh5TilMiYAxWeEVkFHS8lCDcQFnoECAYQAg&usg=AOvVaw2hOMXGyQr3he49splDNdIN)
+- [Advanced Micro Devices, Inc. suppliers manufacturers](/url?opi=89978449&q=CAESdwHEIkXXr2pbDcOEsuqautz8diF4xQBi8mxi-YFe_HswLU83_-Pgphq6l1cosQTE6w1y7xkmRlYTSgUYABiP1ZhZONCSXykKyecsTZHeTiZhKMMVPBMw4RpyN3L05a7TBdCNO-nffT4g1Gisrk2L4GE_uVge41GQ&sa=U&uoh=3&ved=2ahUKEwjWh5TilMiYAxWeEVkFHS8lCDcQFnoECAwQAg&usg=AOvVaw0VTAD3PZe8MI5v05w4GP-R)
 
 ## 元数据
 
-- **更新日期**: 2026-12-09
+- **更新日期**: 2026-12-10
