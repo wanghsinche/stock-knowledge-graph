@@ -3,8 +3,8 @@ ticker: MU
 company: Micron Technology, Inc.
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-10 06:00:05
-last_updated: 2026-12-10
+extracted_at: 2026-12-11 07:51:35
+last_updated: 2026-12-11
 ---
 
 # MU - Micron Technology, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-10
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-10 06:00:05
+- **提取时间**: 2026-12-11 07:51:35
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Micron Technology, Inc. suppliers manufacturers](/go/v1/ATMvqX4Y7FRHaxo_pAGSI0N6apIH3IHSlE-6jNbZgCRawwgynkxM6Cmh8SVR9lUEIvDia6Gm-Pwm8LjaGYrnw9yBXyA5K6LTGkaLalH3q4vCfecaV7YpsaSzFcEMFJmh-qUcGP6NFgbRT9QHvPIbSlOl2wkI8jsUm6u29cpRhhavOIdKozFQbcUBVFhF5DHGhj-UKND0O2KkX9ttpFznpiIZFsw-tFjZDzO51PWnAL0Kuly3URKRTQY)
-- [Micron Technology, Inc. suppliers manufacturers](/go/v1/ATMvqX4Y7FRHaxo_pAGSI0N6apIH3IHSlE-6jNbZgUq2GlgFE359R-ZmWBkBmvznMVYrVbC7XRKih2GU6FQj7BTxVZkqlnQtxqSbAybQ9POmcUQkobPcZcuzSZBihUaG-cIfvniIHo6klKKE1iPAWDaxU3Yd8-64nPnU4EaNndXq2hBxtO-NaFzN2Z8UDP-0uqEVKAc_wiWNdOTwuljstxENC4P9-3demYmNCQ)
+- [Micron Technology, Inc. suppliers manufacturers](/go/v1/ATstQpAdyIK7axurZAG7xl-Wbbjf23GuM7eWSltZgNvC5gDldX7vz0aNhKo8HlP7b35suJQBZWUPKy84fKADxnK_MWs7GgEHS5q2u9P-G8X4pfS11B-OSG503qgIBTyUHMVNaegJBOoCHy11hvqGBOKG20pmuz_WEaX1LLG497qASgChq60UuKPv5iTRV7kzvKzbLZqtFOyFWjZYnaln3Yl35eO2e_aQwOhG1fq3gj0p9WfivGdfgwc)
+- [Micron Technology, Inc. suppliers manufacturers](/go/v1/ATstQpAdyIK7axurZAG7xl-Wbbjf23GuM7eWSltZgUl_QAtaXctMXR_CWFVmbW6pkRMHNQa6K-fKkPVYUp7AYgE_ADS18_2s6FG2L1OLRyD_w-nFOxpfV7CWxGTvMKPusxhdRVBa2MsNqGuzQhUzBtqlSg6rhmhNHJTIH50ASt77Swq9Ow1orWp1WupU0wGbvghPAtwAT5JWe7fuRAF1jc4zcDHgmRIT_LgrAA)
 
 ## 元数据
 
-- **更新日期**: 2026-12-10
+- **更新日期**: 2026-12-11

@@ -3,8 +3,8 @@ ticker: AVGO
 company: Broadcom Inc.
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-10 06:00:39
-last_updated: 2026-12-10
+extracted_at: 2026-12-11 07:51:41
+last_updated: 2026-12-11
 ---
 
 # AVGO - Broadcom Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-10
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-10 06:00:39
+- **提取时间**: 2026-12-11 07:51:41
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Broadcom Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/BCM)
-- [Broadcom Inc. suppliers manufacturers](https://www.broadcom.com/)
+- [Broadcom Inc. suppliers manufacturers](https://csimarket.com/stocks/AVGO-Suppliers)
+- [Broadcom Inc. suppliers manufacturers](https://www.broadcom.com/how-to-buy/partner-distributor-lookup?lang=en)
 
 ## 元数据
 
-- **更新日期**: 2026-12-10
+- **更新日期**: 2026-12-11

@@ -3,8 +3,8 @@ ticker: IBM
 company: International Business Machines Corporation
 sector: Technology
 industry: Information Technology Services
-extracted_at: 2026-12-10 06:04:33
-last_updated: 2026-12-10
+extracted_at: 2026-12-11 07:55:19
+last_updated: 2026-12-11
 ---
 
 # IBM - International Business Machines Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-10
 ## 基本信息
 
 - **所属行业**: Technology / Information Technology Services
-- **提取时间**: 2026-12-10 06:04:33
+- **提取时间**: 2026-12-11 07:55:19
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
+- [International Business Machines Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/IBM)
 - [International Business Machines Corporation suppliers manufacturers](https://csimarket.com/stocks/IBM-Suppliers)
-- [International Business Machines Corporation suppliers manufacturers](https://www.ibisworld.com/united-states/supplieriq/international-business-machines-corporation/348523/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-10
+- **更新日期**: 2026-12-11

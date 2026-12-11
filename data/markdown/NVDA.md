@@ -3,8 +3,8 @@ ticker: NVDA
 company: NVIDIA Corporation
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-10 06:00:10
-last_updated: 2026-12-10
+extracted_at: 2026-12-11 07:51:28
+last_updated: 2026-12-11
 ---
 
 # NVDA - NVIDIA Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-10
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-10 06:00:10
+- **提取时间**: 2026-12-11 07:51:28
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [NVIDIA Corporation suppliers manufacturers](/go/v1/AdvvQbOJy9_paxo_4AHVHUlcdClPAn-ZC7HWuHY4gUj_m8zn2ipuOUdx9WwIi8bNWuFQzYjIZ9QB-KHYGUmaohtTsojt6F6UCcn0JhiZZRHYoA-k9AciXQFfMMjUABaMCut_yPswf6oCw9CL3NIP3kuGq7aSABXxP5BqXhaW63pZ8ymRB1pTm7WSb3z4GMmLs7weOQpv3r2moWx8J2ol-fvI62AYmKxHNoNyg6KrLzOmuAMK)
-- [NVIDIA Corporation suppliers manufacturers](/go/v1/AdvvQbOJy9_paxo_4AHVHUlcdClPAn-ZC7HWuHY4gjY1gHWYbvO1oLs3Kx2sxzP3aAQ3yFJNakGJ_JI5VdaP7XARDRXCP4upJNL_u3mSeHK-uj1M9nxPrHlWV3yEWSfGnSdZi3A9kqdH4sFMfWHjtdv5NPVyyJwdrBypliigtWramGbeMA0EzG_F0Nx4UwkhdIKDBM4OGwsTVe1JqIKqkuMEQs2mys6zmUUL)
+- [NVIDIA Corporation suppliers manufacturers](/url?opi=89978449&q=CAESogEBxCJF17ej-pwmLJ9J2tc23UBsBKv6OHuck4f3HdDZqHLpHdbHQSr2isrtCk6jLmDX8m6KzjoKUtTX3IrbqKwgqR8MnqchDXsoTZ_I3D5fk3qjmLz3b4njc7O4dA-qHjbslNoB-RTqVSOnoW1Fl589mSc3y7BePnNqGPyOAPEitaOWSlo5rKCsXjXo1od9HOG4D5jc9Cpte3L1j9O7jWAkmyw&sa=U&uoh=3&ved=2ahUKEwjB1typ78qYAxVsnCYFHSFkHIkQFnoECBIQAg&usg=AOvVaw2GX1eAl814Yr5A7gh_ol_g+/url?opi=89978449&q=CAESogEBxCJF17ej-pwmLJ9J2tc23UBsBKv6OHuck4f3HdDZqHLpHdbHQSr2isrtCk6jLmDX8m6KzjoKUtTX3IrbqKwgqR8MnqchDXsoTZ_I3D5fk3qjmLz3b4njc7O4dA-qHjbslNoB-RTqVSOnoW1Fl589mSc3y7BePnNqGPyOAPEitaOWSlo5rKCsXjXo1od9HOG4D5jc9Cpte3L1j9O7jWAkmyw&sa=U&uoh=3&ved=2ahUKEwjB1typ78qYAxVsnCYFHSFkHIkQqa4BegQIEhAD&usg=AOvVaw0_uv2ZCD2RPhIe-nfYLDbQ)
+- [NVIDIA Corporation suppliers manufacturers](/url?opi=89978449&q=CAESZwHEIkXXYNQEslOVsQRb897VF6XLmyWhychq4i5aJqgeqJ431c2NYDvFjHgbkS-8nA2HX2S2-qnQLs7iaIUCHKm2ycGDeD0DAC1JW4fyPFSkxoqSCRWc2rSqM-4V4kKPaxFuMsY9PIE&sa=U&uoh=3&ved=2ahUKEwjB1typ78qYAxVsnCYFHSFkHIkQFnoECAoQAg&usg=AOvVaw0sxYo7LrojPAah5PPt1AOU)
 
 ## 元数据
 
-- **更新日期**: 2026-12-10
+- **更新日期**: 2026-12-11
