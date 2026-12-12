@@ -3,8 +3,8 @@ ticker: JPM
 company: JPMorgan Chase & Co.
 sector: Financial Services
 industry: Banks - Diversified
-extracted_at: 2026-12-11 07:54:39
-last_updated: 2026-12-11
+extracted_at: 2026-12-12 08:01:09
+last_updated: 2026-12-12
 ---
 
 # JPM - JPMorgan Chase & Co.
@@ -12,7 +12,7 @@ last_updated: 2026-12-11
 ## 基本信息
 
 - **所属行业**: Financial Services / Banks - Diversified
-- **提取时间**: 2026-12-11 07:54:39
+- **提取时间**: 2026-12-12 08:01:09
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-11
+- **更新日期**: 2026-12-12

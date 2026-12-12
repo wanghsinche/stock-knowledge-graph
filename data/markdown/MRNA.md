@@ -3,8 +3,8 @@ ticker: MRNA
 company: Moderna, Inc.
 sector: Healthcare
 industry: Biotechnology
-extracted_at: 2026-12-11 07:58:18
-last_updated: 2026-12-11
+extracted_at: 2026-12-12 08:00:54
+last_updated: 2026-12-12
 ---
 
 # MRNA - Moderna, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-11
 ## 基本信息
 
 - **所属行业**: Healthcare / Biotechnology
-- **提取时间**: 2026-12-11 07:58:18
+- **提取时间**: 2026-12-12 08:00:54
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Moderna, Inc. suppliers manufacturers](https://finance.yahoo.com/quote/MRNA/)
-- [Moderna, Inc. suppliers manufacturers](https://www.modernatx.com/)
+- [Moderna, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Moderna_COVID-19_vaccine)
+- [Moderna, Inc. suppliers manufacturers](https://www.marketwatch.com/investing/stock/mrna)
 
 ## 元数据
 
-- **更新日期**: 2026-12-11
+- **更新日期**: 2026-12-12

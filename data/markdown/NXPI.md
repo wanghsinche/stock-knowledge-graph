@@ -3,8 +3,8 @@ ticker: NXPI
 company: NXP Semiconductors N.V.
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-11-09 23:58:45
-last_updated: 2026-11-09
+extracted_at: 2026-12-12 07:59:33
+last_updated: 2026-12-12
 ---
 
 # NXPI - NXP Semiconductors N.V.
@@ -12,7 +12,7 @@ last_updated: 2026-11-09
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-11-09 23:58:45
+- **提取时间**: 2026-12-12 07:59:33
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [NXP Semiconductors N.V. suppliers manufacturers](https://finance.yahoo.com/quote/NXPI/)
-- [NXP Semiconductors N.V. suppliers manufacturers](https://www.dasenic.com/product/nxp-usa-inc-mimxrt106advl6br-4678050)
+- [NXP Semiconductors N.V. suppliers manufacturers](https://www.nxp.com/support/sample-and-buy/distributor-network:DISTRIBUTORS)
+- [NXP Semiconductors N.V. suppliers manufacturers](https://www.nxp.com/docs/en/supporting-information/2023-TOP-SUPPLIER-LIST.pdf)
 
 ## 元数据
 
-- **更新日期**: 2026-11-09
+- **更新日期**: 2026-12-12

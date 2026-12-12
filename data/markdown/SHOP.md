@@ -3,8 +3,8 @@ ticker: SHOP
 company: Shopify Inc.
 sector: Technology
 industry: Software - Application
-extracted_at: 2026-12-08 04:47:00
-last_updated: 2026-12-08
+extracted_at: 2026-12-12 07:57:15
+last_updated: 2026-12-12
 ---
 
 # SHOP - Shopify Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-08
 ## 基本信息
 
 - **所属行业**: Technology / Software - Application
-- **提取时间**: 2026-12-08 04:47:00
+- **提取时间**: 2026-12-12 07:57:15
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Shopify Inc. suppliers manufacturers](https://ru.wikipedia.org/wiki/Shopify)
 - [Shopify Inc. suppliers manufacturers](https://www.shopify.com/)
+- [Shopify Inc. suppliers manufacturers](https://www.alibaba.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-08
+- **更新日期**: 2026-12-12

@@ -3,8 +3,8 @@ ticker: MPC
 company: Marathon Petroleum Corporation
 sector: Energy
 industry: Oil & Gas Refining & Marketing
-extracted_at: 2026-09-23 19:25:36
-last_updated: 2026-09-23
+extracted_at: 2026-12-12 07:58:49
+last_updated: 2026-12-12
 ---
 
 # MPC - Marathon Petroleum Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-09-23
 ## 基本信息
 
 - **所属行业**: Energy / Oil & Gas Refining & Marketing
-- **提取时间**: 2026-09-23 19:25:36
+- **提取时间**: 2026-12-12 07:58:49
 
 ## 产业链关系
 
@@ -30,10 +30,10 @@ _暂无数据_
 
 ## 数据来源
 
-- [Marathon Petroleum](https://en.wikipedia.org/wiki/Marathon_Petroleum_Corporation)
-- [Marathon Petroleum Corporation suppliers manufacturers](https://www.marathonpetroleum.com/)
+- 
 - [Marathon Petroleum Corporation suppliers manufacturers](https://csimarket.com/stocks/MPC-Suppliers)
+- [Marathon Petroleum Corporation suppliers manufacturers](https://www.marathonpetroleum.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-09-23
+- **更新日期**: 2026-12-12

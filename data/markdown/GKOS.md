@@ -3,8 +3,8 @@ ticker: GKOS
 company: Glaukos Corporation
 sector: Healthcare
 industry: Medical Devices
-extracted_at: 2026-11-03 21:27:45
-last_updated: 2026-11-03
+extracted_at: 2026-12-12 08:02:11
+last_updated: 2026-12-12
 ---
 
 # GKOS - Glaukos Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-11-03
 ## 基本信息
 
 - **所属行业**: Healthcare / Medical Devices
-- **提取时间**: 2026-11-03 21:27:45
+- **提取时间**: 2026-12-12 08:02:11
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Glaukos Corporation suppliers manufacturers](https://www.linkedin.com/company/glaukos-corporation)
 - [Glaukos Corporation suppliers manufacturers](https://www.glaukos.com/)
+- [Glaukos Corporation suppliers manufacturers](https://www.linkedin.com/company/glaukos-corporation)
 
 ## 元数据
 
-- **更新日期**: 2026-11-03
+- **更新日期**: 2026-12-12

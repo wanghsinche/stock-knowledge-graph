@@ -3,8 +3,8 @@ ticker: COST
 company: Costco Wholesale Corporation
 sector: Consumer Defensive
 industry: Discount Stores
-extracted_at: 2026-12-11 07:54:12
-last_updated: 2026-12-11
+extracted_at: 2026-12-12 08:00:39
+last_updated: 2026-12-12
 ---
 
 # COST - Costco Wholesale Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-11
 ## 基本信息
 
 - **所属行业**: Consumer Defensive / Discount Stores
-- **提取时间**: 2026-12-11 07:54:12
+- **提取时间**: 2026-12-12 08:00:39
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Costco Wholesale Corporation suppliers manufacturers](https://www.trademo.com/manufacturers/costco)
-- [Costco Wholesale Corporation suppliers manufacturers](https://csimarket.com/stocks/COST-Suppliers)
+- [Costco Wholesale Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/Costco)
+- [Costco Wholesale Corporation suppliers manufacturers](https://www.costco.com/?p=3234)
 
 ## 元数据
 
-- **更新日期**: 2026-12-11
+- **更新日期**: 2026-12-12

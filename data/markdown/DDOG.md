@@ -3,8 +3,8 @@ ticker: DDOG
 company: Datadog, Inc.
 sector: Technology
 industry: Software - Application
-extracted_at: 2026-08-10 16:51:12
-last_updated: 2026-08-10
+extracted_at: 2026-12-12 07:59:40
+last_updated: 2026-12-12
 ---
 
 # DDOG - Datadog, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-08-10
 ## 基本信息
 
 - **所属行业**: Technology / Software - Application
-- **提取时间**: 2026-08-10 16:51:12
+- **提取时间**: 2026-12-12 07:59:40
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Datadog, Inc. suppliers manufacturers](https://www.alibaba.com/?src)
-- [Datadog, Inc. suppliers manufacturers](https://www.datadoghq.com/blog/datadog-remote-mcp-server/)
+- [Datadog, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Datadog)
+- [Datadog, Inc. suppliers manufacturers](https://www.datadoghq.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-08-10
+- **更新日期**: 2026-12-12

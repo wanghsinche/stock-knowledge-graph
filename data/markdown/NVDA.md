@@ -3,8 +3,8 @@ ticker: NVDA
 company: NVIDIA Corporation
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-11 07:51:28
-last_updated: 2026-12-11
+extracted_at: 2026-12-12 07:56:26
+last_updated: 2026-12-12
 ---
 
 # NVDA - NVIDIA Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-11
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-11 07:51:28
+- **提取时间**: 2026-12-12 07:56:26
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [NVIDIA Corporation suppliers manufacturers](/url?opi=89978449&q=CAESogEBxCJF17ej-pwmLJ9J2tc23UBsBKv6OHuck4f3HdDZqHLpHdbHQSr2isrtCk6jLmDX8m6KzjoKUtTX3IrbqKwgqR8MnqchDXsoTZ_I3D5fk3qjmLz3b4njc7O4dA-qHjbslNoB-RTqVSOnoW1Fl589mSc3y7BePnNqGPyOAPEitaOWSlo5rKCsXjXo1od9HOG4D5jc9Cpte3L1j9O7jWAkmyw&sa=U&uoh=3&ved=2ahUKEwjB1typ78qYAxVsnCYFHSFkHIkQFnoECBIQAg&usg=AOvVaw2GX1eAl814Yr5A7gh_ol_g+/url?opi=89978449&q=CAESogEBxCJF17ej-pwmLJ9J2tc23UBsBKv6OHuck4f3HdDZqHLpHdbHQSr2isrtCk6jLmDX8m6KzjoKUtTX3IrbqKwgqR8MnqchDXsoTZ_I3D5fk3qjmLz3b4njc7O4dA-qHjbslNoB-RTqVSOnoW1Fl589mSc3y7BePnNqGPyOAPEitaOWSlo5rKCsXjXo1od9HOG4D5jc9Cpte3L1j9O7jWAkmyw&sa=U&uoh=3&ved=2ahUKEwjB1typ78qYAxVsnCYFHSFkHIkQqa4BegQIEhAD&usg=AOvVaw0_uv2ZCD2RPhIe-nfYLDbQ)
-- [NVIDIA Corporation suppliers manufacturers](/url?opi=89978449&q=CAESZwHEIkXXYNQEslOVsQRb897VF6XLmyWhychq4i5aJqgeqJ431c2NYDvFjHgbkS-8nA2HX2S2-qnQLs7iaIUCHKm2ycGDeD0DAC1JW4fyPFSkxoqSCRWc2rSqM-4V4kKPaxFuMsY9PIE&sa=U&uoh=3&ved=2ahUKEwjB1typ78qYAxVsnCYFHSFkHIkQFnoECAoQAg&usg=AOvVaw0sxYo7LrojPAah5PPt1AOU)
+- [NVIDIA Corporation suppliers manufacturers](/url?opi=89978449&q=CAESogEBxCJF10zxnYnXJer6YbxlQKh9Uf6QkKYSkMN1xZoziHPB6TmDKID9xESEpCDpY9Juc5N7AcRGhYxgqxSAZWFEiZD0jUaph1ESD0m3N6muNtJHNNhZw2XK0cQlhlcy1iqDZZ6HzOePdJ2dA7qjvQMHjWkSqvt3HmaZWrb-cS-t0LhEGtbVHHQWDuf37JeuhEyXcg_sQX76D6DBCinSjs7Zs3Y&sa=U&uoh=3&ved=2ahUKEwjK9oioss2YAxVHrYkEHcDvFXEQFnoECAwQAg&usg=AOvVaw2dU2zBO_d5F_mSiQA0Xvr-+/url?opi=89978449&q=CAESogEBxCJF10zxnYnXJer6YbxlQKh9Uf6QkKYSkMN1xZoziHPB6TmDKID9xESEpCDpY9Juc5N7AcRGhYxgqxSAZWFEiZD0jUaph1ESD0m3N6muNtJHNNhZw2XK0cQlhlcy1iqDZZ6HzOePdJ2dA7qjvQMHjWkSqvt3HmaZWrb-cS-t0LhEGtbVHHQWDuf37JeuhEyXcg_sQX76D6DBCinSjs7Zs3Y&sa=U&uoh=3&ved=2ahUKEwjK9oioss2YAxVHrYkEHcDvFXEQqa4BegQIDBAD&usg=AOvVaw0vcvygs7McfWV6nVeDZpqr)
+- [NVIDIA Corporation suppliers manufacturers](/url?opi=89978449&q=CAESugEBxCJF16eiJT-P1OXITgQAMV66khF8ISS0sh43wAef9fj7m9M_BcJgfbeuoVVWQvfmkwi4EbDngtvYaI3dJSHZfhUlMyLElAke5pRDXnc4hTdHt4dnKrVDqQlX6gVSEviEcpSRalS6mxEGq4mZtUaqosT7c1M-rOoGnQ1H7ZLC1pKRFvxALfRme0ey_Pc5smkjMeQkhb2C1opyb3GZE2Qx1OONPNkd7A2z6GR-Fu76pQZHYULCL_xjgYo&sa=U&uoh=3&ved=2ahUKEwjK9oioss2YAxVHrYkEHcDvFXEQFnoECAcQAg&usg=AOvVaw0OqjhZ_FFx_z7h7y8P8utd)
 
 ## 元数据
 
-- **更新日期**: 2026-12-11
+- **更新日期**: 2026-12-12
