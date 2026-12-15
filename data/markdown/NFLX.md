@@ -3,8 +3,8 @@ ticker: NFLX
 company: Netflix, Inc.
 sector: Communication Services
 industry: Entertainment
-extracted_at: 2026-12-12 07:58:57
-last_updated: 2026-12-12
+extracted_at: 2026-12-15 12:22:15
+last_updated: 2026-12-15
 ---
 
 # NFLX - Netflix, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-12
 ## 基本信息
 
 - **所属行业**: Communication Services / Entertainment
-- **提取时间**: 2026-12-12 07:58:57
+- **提取时间**: 2026-12-15 12:22:15
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Netflix, Inc. suppliers manufacturers](https://csimarket.com/stocks/NFLX-Suppliers)
-- [Netflix, Inc. suppliers manufacturers](https://macroplane.com/companies/NFLX/suppliers)
+- [Netflix, Inc. suppliers manufacturers](https://npfp.netflixstudios.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-12
+- **更新日期**: 2026-12-15

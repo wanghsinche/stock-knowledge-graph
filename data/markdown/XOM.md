@@ -3,8 +3,8 @@ ticker: XOM
 company: ExxonMobil Holdings Corporation
 sector: Energy
 industry: Oil & Gas Integrated
-extracted_at: 2026-12-12 08:00:01
-last_updated: 2026-12-12
+extracted_at: 2026-12-15 12:25:40
+last_updated: 2026-12-15
 ---
 
 # XOM - ExxonMobil Holdings Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-12
 ## 基本信息
 
 - **所属行业**: Energy / Oil & Gas Integrated
-- **提取时间**: 2026-12-12 08:00:01
+- **提取时间**: 2026-12-15 12:25:40
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [ExxonMobil Holdings Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/ExxonMobil)
-- [ExxonMobil Holdings Corporation suppliers manufacturers](https://finance.yahoo.com/quote/XOM/)
+- [ExxonMobil Holdings Corporation suppliers manufacturers](https://corporate.exxonmobil.com/procurement/exxonmobil-for-suppliers)
+- [ExxonMobil Holdings Corporation suppliers manufacturers](https://www.altsets.com/companies/exxonmobil)
 
 ## 元数据
 
-- **更新日期**: 2026-12-12
+- **更新日期**: 2026-12-15

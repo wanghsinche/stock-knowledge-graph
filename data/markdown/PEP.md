@@ -3,8 +3,8 @@ ticker: PEP
 company: PepsiCo, Inc.
 sector: Consumer Defensive
 industry: Beverages - Non-Alcoholic
-extracted_at: 2026-10-08 20:57:55
-last_updated: 2026-10-08
+extracted_at: 2026-12-15 12:25:32
+last_updated: 2026-12-15
 ---
 
 # PEP - PepsiCo, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-10-08
 ## 基本信息
 
 - **所属行业**: Consumer Defensive / Beverages - Non-Alcoholic
-- **提取时间**: 2026-10-08 20:57:55
+- **提取时间**: 2026-12-15 12:25:32
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [PepsiCo, Inc. suppliers manufacturers](https://csimarket.com/stocks/PEP-Suppliers)
+- [PepsiCo, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/PepsiCo)
 - [PepsiCo, Inc. suppliers manufacturers](https://www.pepsico.com/suppliers)
 
 ## 元数据
 
-- **更新日期**: 2026-10-08
+- **更新日期**: 2026-12-15

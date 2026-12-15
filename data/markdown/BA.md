@@ -3,8 +3,8 @@ ticker: BA
 company: The Boeing Company
 sector: Industrials
 industry: Aerospace & Defense
-extracted_at: 2026-11-10 00:00:24
-last_updated: 2026-11-10
+extracted_at: 2026-12-15 12:22:22
+last_updated: 2026-12-15
 ---
 
 # BA - The Boeing Company
@@ -12,7 +12,7 @@ last_updated: 2026-11-10
 ## 基本信息
 
 - **所属行业**: Industrials / Aerospace & Defense
-- **提取时间**: 2026-11-10 00:00:24
+- **提取时间**: 2026-12-15 12:22:22
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [The Boeing Company suppliers manufacturers](https://www.boeingsuppliers.com/)
-- [The Boeing Company suppliers manufacturers](https://boltflight.com/boeing-parts-manufacturers-a-comprehensive-overview-of-key-global-suppliers/)
+- [The Boeing Company suppliers manufacturers](https://www.boeing.com/)
+- [The Boeing Company suppliers manufacturers](https://phdessay.com/boeing-case-analysis/)
 
 ## 元数据
 
-- **更新日期**: 2026-11-10
+- **更新日期**: 2026-12-15
