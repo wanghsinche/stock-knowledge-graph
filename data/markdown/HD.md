@@ -3,8 +3,8 @@ ticker: HD
 company: The Home Depot, Inc.
 sector: Consumer Cyclical
 industry: Home Improvement Retail
-extracted_at: 2026-12-08 04:49:29
-last_updated: 2026-12-08
+extracted_at: 2026-12-16 22:54:11
+last_updated: 2026-12-16
 ---
 
 # HD - The Home Depot, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-08
 ## 基本信息
 
 - **所属行业**: Consumer Cyclical / Home Improvement Retail
-- **提取时间**: 2026-12-08 04:49:29
+- **提取时间**: 2026-12-16 22:54:11
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-08
+- **更新日期**: 2026-12-16

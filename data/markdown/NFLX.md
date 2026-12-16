@@ -3,7 +3,7 @@ ticker: NFLX
 company: Netflix, Inc.
 sector: Communication Services
 industry: Entertainment
-extracted_at: 2026-12-16 07:37:34
+extracted_at: 2026-12-16 22:52:43
 last_updated: 2026-12-16
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Communication Services / Entertainment
-- **提取时间**: 2026-12-16 07:37:34
+- **提取时间**: 2026-12-16 22:52:43
 
 ## 产业链关系
 

@@ -3,7 +3,7 @@ ticker: UNH
 company: UnitedHealth Group Incorporated
 sector: Healthcare
 industry: Healthcare Plans
-extracted_at: 2026-12-16 07:40:41
+extracted_at: 2026-12-16 22:55:17
 last_updated: 2026-12-16
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Healthcare / Healthcare Plans
-- **提取时间**: 2026-12-16 07:40:41
+- **提取时间**: 2026-12-16 22:55:17
 
 ## 产业链关系
 

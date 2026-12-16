@@ -3,7 +3,7 @@ ticker: AMD
 company: Advanced Micro Devices, Inc.
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-16 07:34:56
+extracted_at: 2026-12-16 22:50:19
 last_updated: 2026-12-16
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-16 07:34:56
+- **提取时间**: 2026-12-16 22:50:19
 
 ## 产业链关系
 

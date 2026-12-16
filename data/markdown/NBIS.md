@@ -3,7 +3,7 @@ ticker: NBIS
 company: NBIS
 sector: Communication Services
 industry: Internet Content & Information
-extracted_at: 2026-12-16 07:41:22
+extracted_at: 2026-12-16 22:55:07
 last_updated: 2026-12-16
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Communication Services / Internet Content & Information
-- **提取时间**: 2026-12-16 07:41:22
+- **提取时间**: 2026-12-16 22:55:07
 
 ## 产业链关系
 

@@ -3,7 +3,7 @@ ticker: SPCX
 company: Space Exploration Technologies Corp.
 sector: Industrials
 industry: Aerospace & Defense
-extracted_at: 2026-12-16 07:34:07
+extracted_at: 2026-12-16 22:50:12
 last_updated: 2026-12-16
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Industrials / Aerospace & Defense
-- **提取时间**: 2026-12-16 07:34:07
+- **提取时间**: 2026-12-16 22:50:12
 
 ## 产业链关系
 

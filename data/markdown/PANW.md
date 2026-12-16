@@ -3,7 +3,7 @@ ticker: PANW
 company: Palo Alto Networks, Inc.
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-16 07:36:54
+extracted_at: 2026-12-16 22:52:05
 last_updated: 2026-12-16
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-16 07:36:54
+- **提取时间**: 2026-12-16 22:52:05
 
 ## 产业链关系
 
@@ -32,7 +32,7 @@ _暂无数据_
 
 - 
 - [Palo Alto Networks, Inc. suppliers manufacturers](https://www.paloaltonetworks.com/)
-- [Palo Alto Networks, Inc. suppliers manufacturers](https://www.streamlined.finance/symbol/PANW)
+- [Palo Alto Networks, Inc. suppliers manufacturers](https://www.linkedin.com/company/palo-alto-networks)
 
 ## 元数据
 
