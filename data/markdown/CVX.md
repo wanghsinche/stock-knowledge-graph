@@ -3,8 +3,8 @@ ticker: CVX
 company: Chevron Corporation
 sector: Energy
 industry: Oil & Gas Integrated
-extracted_at: 2026-12-01 06:23:38
-last_updated: 2026-12-01
+extracted_at: 2026-12-16 07:39:59
+last_updated: 2026-12-16
 ---
 
 # CVX - Chevron Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-01
 ## 基本信息
 
 - **所属行业**: Energy / Oil & Gas Integrated
-- **提取时间**: 2026-12-01 06:23:38
+- **提取时间**: 2026-12-16 07:39:59
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Chevron Corporation suppliers manufacturers](https://pasadena.chevron.com/work-with-us/suppliers)
-- [Chevron Corporation suppliers manufacturers](https://richmond.chevron.com/work-with-us/suppliers)
+- [Chevron Corporation suppliers manufacturers](https://www.bing.com/aclick?ld=e8iTQOMxSQcLLXqTWzk3a9gjVUCUw1A5qZXY7SVWfOY_Vid_w28YJ6HNrvwi3l-YklYUV3UUEg4IpzcrTJ6Yo8XSCBPTsiQ7Hdyli1X0cynK_bFIuDGXuQNFb_eeuZkaKnd8lNhWCQnLcf6Rxnsnjoc64afncQ-kxMFsMoU-Mi4xZyX5eqaS2oj4Ko1ifvp4pb8kkfrw&u=aHR0cHMlM2ElMmYlMmZwaXhlbC5ldmVyZXN0dGVjaC5uZXQlMmY1NzY0JTJmY3ElM2Zldl9zaWQlM2QxMCUyNmV2X2xuJTNkY2hldnJvbiUyNTIwYnVzaW5lc3MlMjZldl9sdHglM2QlMjZldl9seCUzZGt3ZC04MDgxNDUwNjE5OTc5NSUzYWxvYy00MDkzJTI2ZXZfY3J4JTNkODA4MTQzMTQwNDM3NTclMjZldl9tdCUzZHAlMjZldl9kdmMlM2RjJTI2ZXZfcGh5JTNkNDYzMTMlMjZldl9sb2MlM2QlMjZldl9jeCUzZDY4ODkwNzYzNiUyNmV2X2F4JTNkMTI5MzAyNzA4MDUxMDY3MCUyNmV2X2V4JTNkJTI2ZXZfZWZpZCUzZDc1Y2VjZjQ3NDlmODFkMGVjMjZhYTQ2NTA5YjE4Y2M5JTNhRyUzYXMlMjZ1cmwlM2RodHRwcyUyNTNBJTI1MkYlMjUyRnd3dy5jaGV2cm9udGV4YWNvYnVzaW5lc3NjYXJkLmNvbSUyNTJGYnVzaW5lc3MtYW5kLWFjY2Vzc19zZW0lMjUyRiUyNTNGY2MlMjUzREhWViUyNTI1N0NIN0JYJTI1MjZ1dG1fc291cmNlJTI1M0RiaW5nJTI1MjZ1dG1fbWVkaXVtJTI1M0RjcGMlMjUyNnV0bV9jYW1wYWlnbiUyNTNEQ2hldnJvbiUyNTJCVGV4YWNvJTI1MjU3Q0JyYW5kJTI1MjZ1dG1fdGVybSUyNTNEY2hldnJvbiUyNTI1MjBidXNpbmVzcyUyNTI2ZWZfaWQlMjUzRDc1Y2VjZjQ3NDlmODFkMGVjMjZhYTQ2NTA5YjE4Y2M5JTI1M0FHJTI1M0FzJTI1MjZ1dG1fc291cmNlJTI1M0RCaW5nJTI1MjZ1dG1fbWVkaXVtJTI1M0RjcGMlMjUyNnV0bV9jYW1wYWlnbiUyNTNEJTI1N0JlZl9jYW1wYWlnbiUyNTdEJTI1MjZ1dG1fdGVybSUyNTNEY2hldnJvbiUyNTI1MjBidXNpbmVzcyUyNm1zY2xraWQlM2Q3NWNlY2Y0NzQ5ZjgxZDBlYzI2YWE0NjUwOWIxOGNjOQ&rlid=75cecf4749f81d0ec26aa46509b18cc9)
+- [Chevron Corporation suppliers manufacturers](https://csimarket.com/stocks/CVX-Suppliers)
 
 ## 元数据
 
-- **更新日期**: 2026-12-01
+- **更新日期**: 2026-12-16

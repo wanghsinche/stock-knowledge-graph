@@ -3,8 +3,8 @@ ticker: CCJ
 company: Cameco Corporation
 sector: Energy
 industry: Uranium
-extracted_at: 2026-12-15 12:26:44
-last_updated: 2026-12-15
+extracted_at: 2026-12-16 07:41:35
+last_updated: 2026-12-16
 ---
 
 # CCJ - Cameco Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-15
 ## 基本信息
 
 - **所属行业**: Energy / Uranium
-- **提取时间**: 2026-12-15 12:26:44
+- **提取时间**: 2026-12-16 07:41:35
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Cameco Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/Cameco)
+- [Cameco Corporation suppliers manufacturers](https://www.cameco.com/businesses)
 - [Cameco Corporation suppliers manufacturers](https://www.cameco.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-15
+- **更新日期**: 2026-12-16

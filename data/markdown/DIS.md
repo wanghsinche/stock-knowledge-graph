@@ -3,8 +3,8 @@ ticker: DIS
 company: The Walt Disney Company
 sector: Communication Services
 industry: Entertainment
-extracted_at: 2026-12-09 01:36:42
-last_updated: 2026-12-09
+extracted_at: 2026-12-16 07:39:23
+last_updated: 2026-12-16
 ---
 
 # DIS - The Walt Disney Company
@@ -12,7 +12,7 @@ last_updated: 2026-12-09
 ## 基本信息
 
 - **所属行业**: Communication Services / Entertainment
-- **提取时间**: 2026-12-09 01:36:42
+- **提取时间**: 2026-12-16 07:39:23
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [The Walt Disney Company suppliers manufacturers](https://en.wikipedia.org/wiki/The_Walt_Disney_Company)
-- [The Walt Disney Company suppliers manufacturers](https://thewaltdisneycompany.com/)
+- [The Walt Disney Company suppliers manufacturers](https://www.bing.com/aclick?ld=e83a77ANVcpoI2DRfrBpWOFzVUCUxSaETNAjzv1LNQ-2rnzmPHQTx_ONZ4dEE-dgAaSI-ISnmUeQq4rp8hJ5wdRTLDIVAkX8d2JAlTGukfrw8eUM4QJee388byoElwFjeGBayuDQihys6PjqFpbPotFXxrwiSj82QR8Xmtx3pCiojXyKlETp-36iHtPKVEjsJ3CW93TA&u=aHR0cHMlM2ElMmYlMmZwaXhlbC5ldmVyZXN0dGVjaC5uZXQlMmY1MDYwJTJmY3ElM2Zldl9zaWQlM2QxMCUyNmV2X2xuJTNkd2FsdCUyNTIwZGlzbmV5JTI2ZXZfbHR4JTNkJTI2ZXZfbHglM2Rrd2QtODAxOTU5NzE2NzE1NzUlM2Fsb2MtMTkwJTI2ZXZfY3J4JTNkODAxOTU3NjA0Mzk2MzMlMjZldl9tdCUzZHAlMjZldl9kdmMlM2RjJTI2ZXZfcGh5JTNkNDYzMTMlMjZldl9sb2MlM2QlMjZldl9jeCUzZDMzNTU0NjAwNSUyNmV2X2F4JTNkMTI4MzEzMDIxOTYxMjU0OSUyNmV2X2V4JTNkJTI2ZXZfZWZpZCUzZGZjNmEwOTFkNDg4ZTEwMDY3OTViNjIzZjA4YWQ2ZjliJTNhRyUzYXMlMjZ1cmwlM2RodHRwcyUyNTNBJTI1MkYlMjUyRmRpc25leXdvcmxkLmRpc25leS5nby5jb20lMjUyRnZhY2F0aW9uLXBsYW5uaW5nJTI1MkYlMjUzRmVmX2lkJTI1M0RmYzZhMDkxZDQ4OGUxMDA2Nzk1YjYyM2YwOGFkNmY5YiUyNTNBRyUyNTNBcyUyNTI2c19rd2NpZCUyNTNEQUwhNTA2MCExMCE4MDE5NTc2MDQzOTYzMyEhISE4MDE5NTk3MTY3MTU3NSEhMzM1NTQ2MDA1ITEyODMxMzAyMTk2MTI1NDklMjUyNkNNUCUyNTNES05DLUZZMjdfV0RXX1RSQV9EWEZfVzM2NV9TQ1BfU0NQX1dEV0JyYW5kJTI1MjU3Q0IlMjUyNTdDNTI3MTIxMy5SUi5BTS4wMS4wMSUyNTI1N0NNOFpMNlRKJTI1MjU3Q0JSJTI1N0M4MDE5NTc2MDQzOTYzMyUyNTI2a2V5d29yZF9pZCUyNTNEa3dkLTgwMTk1OTcxNjcxNTc1JTI1M0Fsb2MtMTkwJTI1N0NkYyUyNTdDd2FsdCUyNTI1MjBkaXNuZXklMjU3QzgwMTk1NzYwNDM5NjMzJTI1N0NwJTI1N0M1MDYwJTI1M0ExMCUyNTdDJTI1MjZtc2Nsa2lkJTI1M0RmYzZhMDkxZDQ4OGUxMDA2Nzk1YjYyM2YwOGFkNmY5YiUyNm1zY2xraWQlM2RmYzZhMDkxZDQ4OGUxMDA2Nzk1YjYyM2YwOGFkNmY5Yg&rlid=fc6a091d488e1006795b623f08ad6f9b)
+- [The Walt Disney Company suppliers manufacturers](https://thewaltdisneycompany.com/app/uploads/Suppliers-Document.pdf)
 
 ## 元数据
 
-- **更新日期**: 2026-12-09
+- **更新日期**: 2026-12-16

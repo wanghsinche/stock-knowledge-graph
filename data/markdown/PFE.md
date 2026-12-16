@@ -1,18 +1,18 @@
 ---
 ticker: PFE
-company: PFE
+company: Pfizer Inc.
 sector: Healthcare
 industry: Drug Manufacturers - General
-extracted_at: 2026-08-19 16:24:09
-last_updated: 2026-08-19
+extracted_at: 2026-12-16 07:37:01
+last_updated: 2026-12-16
 ---
 
-# PFE - PFE
+# PFE - Pfizer Inc.
 
 ## 基本信息
 
 - **所属行业**: Healthcare / Drug Manufacturers - General
-- **提取时间**: 2026-08-19 16:24:09
+- **提取时间**: 2026-12-16 07:37:01
 
 ## 产业链关系
 
@@ -30,10 +30,10 @@ _暂无数据_
 
 ## 数据来源
 
-- [PFE](https://en.wikipedia.org/wiki/PFE)
-- [PFE suppliers manufacturers](https://www.alibaba.com/atos-pump-suppliers.html)
-- [PFE suppliers manufacturers](https://csimarket.com/stocks/PFE-Suppliers)
+- 
+- [Pfizer Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Pfizer)
+- [Pfizer Inc. suppliers manufacturers](https://csimarket.com/stocks/PFE-Suppliers)
 
 ## 元数据
 
-- **更新日期**: 2026-08-19
+- **更新日期**: 2026-12-16

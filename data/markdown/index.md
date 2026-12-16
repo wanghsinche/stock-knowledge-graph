@@ -1,6 +1,6 @@
 ---
 title: 股票知识图谱索引
-last_updated: 2026-12-15
+last_updated: 2026-12-16
 ---
 
 # 股票知识图谱索引
@@ -11,62 +11,62 @@ last_updated: 2026-12-15
 
 - **更新模式**: 活跃股票 + 关注列表
 - **跟踪股票数**: 53
-- **最后更新**: 2026-12-15 12:26:44
+- **最后更新**: 2026-12-16 07:41:35
 
 ## 股票列表
 
 | 股票代码 | 公司名称 | 行业 | 关系数 |
 |---------|---------|------|--------|
-| MU | Micron Technology, Inc. | Semiconductors | 0 |
 | NVDA | NVIDIA Corporation | Semiconductors | 0 |
-| ANT | Anthropic, PBC Class A Common Stock | Software - Application | 0 |
+| MU | Micron Technology, Inc. | Semiconductors | 0 |
+| ANT | Anthropic, PBC | Software - Application | 0 |
 | SPCX | Space Exploration Technologies Corp. | Aerospace & Defense | 0 |
-| TSLA | Tesla, Inc. | Auto Manufacturers | 0 |
+| MSFT | Microsoft Corporation | Software - Infrastructure | 0 |
 | AAPL | Apple Inc. | Consumer Electronics | 0 |
 | AVGO | Broadcom Inc. | Semiconductors | 0 |
-| MSFT | Microsoft Corporation | Software - Infrastructure | 0 |
-| META | Meta Platforms, Inc. | Internet Content & Information | 0 |
-| AMZN | Amazon.com, Inc. | Internet Retail | 0 |
-| AMD | Advanced Micro Devices, Inc. | Semiconductors | 0 |
-| GOOGL | Alphabet Inc. | Internet Content & Information | 0 |
-| SNDK | Sandisk Corporation | Computer Hardware | 0 |
+| TSLA | Tesla, Inc. | Auto Manufacturers | 0 |
 | ORCL | Oracle Corporation | Software - Infrastructure | 0 |
+| AMD | Advanced Micro Devices, Inc. | Semiconductors | 0 |
+| AMZN | Amazon.com, Inc. | Internet Retail | 0 |
+| SNDK | Sandisk Corporation | Computer Hardware | 0 |
+| GOOGL | Alphabet Inc. | Internet Content & Information | 0 |
+| META | Meta Platforms, Inc. | Internet Content & Information | 0 |
 | INTC | Intel Corporation | Semiconductors | 0 |
-| LLY | Eli Lilly and Company | Drug Manufacturers - General | 0 |
-| JPM | JPMorgan Chase & Co. | Banks - Diversified | 0 |
-| CSCO | Cisco Systems, Inc. | Communication Equipment | 0 |
-| V | Visa Inc. | Credit Services | 0 |
-| MRVL | Marvell Technology, Inc. | Semiconductors | 0 |
-| COST | Costco Wholesale Corporation | Discount Stores | 0 |
-| PLTR | Palantir Technologies Inc. | Software - Infrastructure | 0 |
-| SHOP | Shopify Inc. | Software - Application | 0 |
-| NFLX | Netflix, Inc. | Entertainment | 0 |
-| BA | The Boeing Company | Aerospace & Defense | 0 |
-| GEV | GE Vernova Inc. | Specialty Industrial Machinery | 0 |
-| BAC | Bank of America Corporation | Banks - Diversified | 0 |
-| BMY | Bristol-Myers Squibb Company | Drug Manufacturers - General | 0 |
-| PANW | Palo Alto Networks, Inc. | Software - Infrastructure | 0 |
-| LITE | Lumentum Holdings Inc. | Communication Equipment | 0 |
-| APP | AppLovin Corporation | Advertising Agencies | 0 |
-| DELL | Dell Technologies Inc. | Computer Hardware | 0 |
-| WMT | Walmart Inc. | Discount Stores | 0 |
 | NET | Cloudflare, Inc. | Software - Infrastructure | 0 |
-| SNOW | Snowflake Inc. | Software - Application | 0 |
-| AMAT | Applied Materials, Inc. | Semiconductor Equipment & Materials | 0 |
-| JNJ | Johnson & Johnson | Drug Manufacturers - General | 0 |
-| CRWV | CoreWeave, Inc. | Software - Infrastructure | 0 |
+| JPM | JPMorgan Chase & Co. | Banks - Diversified | 0 |
+| V | Visa Inc. | Credit Services | 0 |
+| CSCO | Cisco Systems, Inc. | Communication Equipment | 0 |
+| LLY | Eli Lilly and Company | Drug Manufacturers - General | 0 |
+| MRVL | Marvell Technology, Inc. | Semiconductors | 0 |
+| RYTM | Rhythm Pharmaceuticals, Inc. | Biotechnology | 0 |
+| BAC | Bank of America Corporation | Banks - Diversified | 0 |
+| PANW | Palo Alto Networks, Inc. | Software - Infrastructure | 0 |
+| PFE | Pfizer Inc. | Drug Manufacturers - General | 0 |
+| SHOP | Shopify Inc. | Software - Application | 0 |
+| WMT | Walmart Inc. | Discount Stores | 0 |
 | WDC | Western Digital Corporation | Computer Hardware | 0 |
-| ABBV | AbbVie Inc. | Drug Manufacturers - General | 0 |
-| COHR | Coherent Corp. | Scientific & Technical Instruments | 0 |
+| NFLX | Netflix, Inc. | Entertainment | 0 |
+| XOM | ExxonMobil Holdings Corporation | Oil & Gas Integrated | 0 |
+| LITE | Lumentum Holdings Inc. | Communication Equipment | 0 |
+| PLTR | Palantir Technologies Inc. | Software - Infrastructure | 0 |
+| APP | AppLovin Corporation | Advertising Agencies | 0 |
+| CRWV | CoreWeave, Inc. | Software - Infrastructure | 0 |
+| GEV | GE Vernova Inc. | Specialty Industrial Machinery | 0 |
+| JNJ | Johnson & Johnson | Drug Manufacturers - General | 0 |
 | STX | Seagate Technology Holdings plc | Computer Hardware | 0 |
+| COST | Costco Wholesale Corporation | Discount Stores | 0 |
+| CRWD | CrowdStrike Holdings, Inc. | Software - Infrastructure | 0 |
+| MA | Mastercard Incorporated | Credit Services | 0 |
+| DIS | The Walt Disney Company | Entertainment | 0 |
+| MRK | Merck & Co., Inc. | Drug Manufacturers - General | 0 |
+| GE | GE Aerospace | Aerospace & Defense | 0 |
+| DELL | Dell Technologies Inc. | Computer Hardware | 0 |
+| CVX | Chevron Corporation | Oil & Gas Integrated | 0 |
+| ABBV | AbbVie Inc. | Drug Manufacturers - General | 0 |
 | LRCX | Lam Research Corporation | Semiconductor Equipment & Materials | 0 |
 | UNH | UnitedHealth Group Incorporated | Healthcare Plans | 0 |
-| PEP | PepsiCo, Inc. | Beverages - Non-Alcoholic | 0 |
-| XOM | ExxonMobil Holdings Corporation | Oil & Gas Integrated | 0 |
-| KO | The Coca-Cola Company | Beverages - Non-Alcoholic | 0 |
-| GE | GE Aerospace | Aerospace & Defense | 0 |
-| BE | Bloom Energy Corporation | Electrical Equipment & Parts | 0 |
-| NOW | ServiceNow, Inc. | Software - Application | 0 |
+| IBM | International Business Machines Corporation | Information Technology Services | 0 |
+| MSTR | Strategy Inc | Software - Application | 0 |
 | MRNA | Moderna, Inc. | Biotechnology | 0 |
 | NBIS | NBIS | Internet Content & Information | 0 |
 | CCJ | Cameco Corporation | Uranium | 0 |
