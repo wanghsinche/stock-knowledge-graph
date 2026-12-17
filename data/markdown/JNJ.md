@@ -3,8 +3,8 @@ ticker: JNJ
 company: Johnson & Johnson
 sector: Healthcare
 industry: Drug Manufacturers - General
-extracted_at: 2026-12-16 22:53:22
-last_updated: 2026-12-16
+extracted_at: 2026-12-17 20:15:25
+last_updated: 2026-12-17
 ---
 
 # JNJ - Johnson & Johnson
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Healthcare / Drug Manufacturers - General
-- **提取时间**: 2026-12-16 22:53:22
+- **提取时间**: 2026-12-17 20:15:25
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Johnson & Johnson suppliers manufacturers](https://www.britannica.com/money/Johnson-and-Johnson)
-- [Johnson & Johnson suppliers manufacturers](https://www.wholesaleforum.com/discuss/other-health-care-products-2849/johnson-johnson-suppliers-wholesalers-health-care-pharmaceutical-medical-diagnostics-products-35508-print/)
+- [Johnson & Johnson suppliers manufacturers](https://www.go4worldbusiness.com/find?searchText=johnson-and-johnson&BuyersOrSuppliers=suppliers)
+- [Johnson & Johnson suppliers manufacturers](https://www.alibaba.com/johnson-johnson-products-suppliers.html)
 
 ## 元数据
 
-- **更新日期**: 2026-12-16
+- **更新日期**: 2026-12-17

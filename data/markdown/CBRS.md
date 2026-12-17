@@ -3,8 +3,8 @@ ticker: CBRS
 company: Cerebras Systems Inc.
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-02 13:24:25
-last_updated: 2026-12-02
+extracted_at: 2026-12-17 20:14:58
+last_updated: 2026-12-17
 ---
 
 # CBRS - Cerebras Systems Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-02
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-02 13:24:25
+- **提取时间**: 2026-12-17 20:14:58
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-02
+- **更新日期**: 2026-12-17

@@ -3,8 +3,8 @@ ticker: ACN
 company: Accenture plc
 sector: Technology
 industry: Information Technology Services
-extracted_at: 2026-12-16 22:53:29
-last_updated: 2026-12-16
+extracted_at: 2026-12-17 20:12:24
+last_updated: 2026-12-17
 ---
 
 # ACN - Accenture plc
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Technology / Information Technology Services
-- **提取时间**: 2026-12-16 22:53:29
+- **提取时间**: 2026-12-17 20:12:24
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-16
+- **更新日期**: 2026-12-17
