@@ -3,8 +3,8 @@ ticker: MSFT
 company: Microsoft Corporation
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-17 20:09:26
-last_updated: 2026-12-17
+extracted_at: 2026-12-18 20:14:50
+last_updated: 2026-12-18
 ---
 
 # MSFT - Microsoft Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-17
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-17 20:09:26
+- **提取时间**: 2026-12-18 20:14:50
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Microsoft Corporation suppliers manufacturers](https://csimarket.com/stocks/MSFT-Suppliers)
-- [Microsoft Corporation suppliers manufacturers](https://evidinvest.com/supply-chain/MSFT)
+- [Microsoft Corporation suppliers manufacturers](/url?opi=89978449&q=CAESeAHEIkXXkuJww_2nMTlKERhLvkg07URfJjXaaeq51ZPhsBtqDHEcDdI9MVU_PhBZPT0Yl89cKpOvQTzmtaOh4d5AB8k1eONEVJqyFAtfTvcwX7a40NuRPNRcvT7A6CeuHnpe7FLChHclKbz89ksJiOScIvR-IchAuA&sa=U&uoh=3&ved=2ahUKEwjm9MfE4t2YAxWYl2oFHU7KKmIQFnoECAwQAg&usg=AOvVaw33WmY-YTgLg4zXizfzz4KS)
+- [Microsoft Corporation suppliers manufacturers](/url?opi=89978449&q=CAESZwHEIkXXmc58oyyRMLcGxy7q7wJHJWb57vy2Dig9-eDiU3RYCXE2qcnlxIVqzk80eReEUj4Fm-mwWDtJN1emLA18YO-FzayarsmYu08NP9u1wdQvwOmfAdcSymzF3lOwSQogIMYJ1jU&sa=U&uoh=3&ved=2ahUKEwjm9MfE4t2YAxWYl2oFHU7KKmIQFnoECAkQAg&usg=AOvVaw1oUgumFF4Mrg5hguuUsddk)
 
 ## 元数据
 
-- **更新日期**: 2026-12-17
+- **更新日期**: 2026-12-18

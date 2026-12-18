@@ -3,8 +3,8 @@ ticker: ANT
 company: Anthropic, PBC
 sector: Technology
 industry: Software - Application
-extracted_at: 2026-12-17 20:08:43
-last_updated: 2026-12-17
+extracted_at: 2026-12-18 20:14:01
+last_updated: 2026-12-18
 ---
 
 # ANT - Anthropic, PBC
@@ -12,7 +12,7 @@ last_updated: 2026-12-17
 ## 基本信息
 
 - **所属行业**: Technology / Software - Application
-- **提取时间**: 2026-12-17 20:08:43
+- **提取时间**: 2026-12-18 20:14:01
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
+- [Anthropic, PBC suppliers manufacturers](https://akta.pro/company-profiles/02i6dip/anthropic-pbc)
 - [Anthropic, PBC suppliers manufacturers](https://www.antohropic.com/)
-- [Anthropic, PBC suppliers manufacturers](https://claude.com/resources/articles/make-widgets)
 
 ## 元数据
 
-- **更新日期**: 2026-12-17
+- **更新日期**: 2026-12-18

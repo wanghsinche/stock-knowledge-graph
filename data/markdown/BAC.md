@@ -3,8 +3,8 @@ ticker: BAC
 company: Bank of America Corporation
 sector: Financial Services
 industry: Banks - Diversified
-extracted_at: 2026-12-17 20:12:48
-last_updated: 2026-12-17
+extracted_at: 2026-12-18 20:20:32
+last_updated: 2026-12-18
 ---
 
 # BAC - Bank of America Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-17
 ## 基本信息
 
 - **所属行业**: Financial Services / Banks - Diversified
-- **提取时间**: 2026-12-17 20:12:48
+- **提取时间**: 2026-12-18 20:20:32
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Bank of America Corporation suppliers manufacturers](https://www.bankofamerica.com/)
-- [Bank of America Corporation suppliers manufacturers](https://www.linkedin.com/company/bank-of-america)
+- [Bank of America Corporation suppliers manufacturers](https://careers.bankofamerica.com/en-us/errors/404)
+- [Bank of America Corporation suppliers manufacturers](https://www.britannica.com/money/A-P-Giannini)
 
 ## 元数据
 
-- **更新日期**: 2026-12-17
+- **更新日期**: 2026-12-18

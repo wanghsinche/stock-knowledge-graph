@@ -3,8 +3,8 @@ ticker: NKE
 company: NIKE, Inc.
 sector: Consumer Cyclical
 industry: Footwear & Accessories
-extracted_at: 2026-11-17 23:17:18
-last_updated: 2026-11-17
+extracted_at: 2026-12-18 20:19:56
+last_updated: 2026-12-18
 ---
 
 # NKE - NIKE, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-11-17
 ## 基本信息
 
 - **所属行业**: Consumer Cyclical / Footwear & Accessories
-- **提取时间**: 2026-11-17 23:17:18
+- **提取时间**: 2026-12-18 20:19:56
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [NIKE, Inc. suppliers manufacturers](https://suppliers.nike.com/)
+- [NIKE, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Nike,_Inc.)
 - [NIKE, Inc. suppliers manufacturers](https://csimarket.com/stocks/NKE-Suppliers)
 
 ## 元数据
 
-- **更新日期**: 2026-11-17
+- **更新日期**: 2026-12-18
