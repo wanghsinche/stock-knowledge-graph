@@ -3,8 +3,8 @@ ticker: PLTR
 company: Palantir Technologies Inc.
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-18 20:15:38
-last_updated: 2026-12-18
+extracted_at: 2026-12-21 22:48:25
+last_updated: 2026-12-21
 ---
 
 # PLTR - Palantir Technologies Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-18
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-18 20:15:38
+- **提取时间**: 2026-12-21 22:48:25
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Palantir Technologies Inc. suppliers manufacturers](https://www.businesswire.com/news/home/20240807171687/en/From-the-Farm-to-the-Frosty-Palantir-and-Wendys-Partner-on-AI-and-Supply-Chain-Digitalization)
-- [Palantir Technologies Inc. suppliers manufacturers](https://www.securitylab.ru/blog/personal/Bitshield/360727.php)
+- [Palantir Technologies Inc. suppliers manufacturers](https://csimarket.com/stocks/PLTR-Suppliers)
+- [Palantir Technologies Inc. suppliers manufacturers](https://www.palantir.com/offerings/procurement/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-18
+- **更新日期**: 2026-12-21

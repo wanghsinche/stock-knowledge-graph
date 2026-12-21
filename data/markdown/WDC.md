@@ -3,8 +3,8 @@ ticker: WDC
 company: Western Digital Corporation
 sector: Technology
 industry: Computer Hardware
-extracted_at: 2026-12-18 20:18:07
-last_updated: 2026-12-18
+extracted_at: 2026-12-21 22:51:03
+last_updated: 2026-12-21
 ---
 
 # WDC - Western Digital Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-18
 ## 基本信息
 
 - **所属行业**: Technology / Computer Hardware
-- **提取时间**: 2026-12-18 20:18:07
+- **提取时间**: 2026-12-21 22:51:03
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-18
+- **更新日期**: 2026-12-21

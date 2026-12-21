@@ -3,8 +3,8 @@ ticker: UNH
 company: UnitedHealth Group Incorporated
 sector: Healthcare
 industry: Healthcare Plans
-extracted_at: 2026-12-17 20:15:07
-last_updated: 2026-12-17
+extracted_at: 2026-12-21 22:50:37
+last_updated: 2026-12-21
 ---
 
 # UNH - UnitedHealth Group Incorporated
@@ -12,7 +12,7 @@ last_updated: 2026-12-17
 ## 基本信息
 
 - **所属行业**: Healthcare / Healthcare Plans
-- **提取时间**: 2026-12-17 20:15:07
+- **提取时间**: 2026-12-21 22:50:37
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [UnitedHealth Group Incorporated suppliers manufacturers](https://csimarket.com/stocks/fundamentals_glance.php?code=UNH)
-- [UnitedHealth Group Incorporated suppliers manufacturers](https://stockanalysis.com/stocks/unh/)
+- [UnitedHealth Group Incorporated suppliers manufacturers](https://www.unitedhealthgroup.com/)
+- [UnitedHealth Group Incorporated suppliers manufacturers](https://companiesmarketcap.com/united-health/overview/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-17
+- **更新日期**: 2026-12-21

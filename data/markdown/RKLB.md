@@ -3,8 +3,8 @@ ticker: RKLB
 company: Rocket Lab Corporation
 sector: Industrials
 industry: Aerospace & Defense
-extracted_at: 2026-12-16 22:55:25
-last_updated: 2026-12-16
+extracted_at: 2026-12-21 22:51:58
+last_updated: 2026-12-21
 ---
 
 # RKLB - Rocket Lab Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Industrials / Aerospace & Defense
-- **提取时间**: 2026-12-16 22:55:25
+- **提取时间**: 2026-12-21 22:51:58
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Rocket Lab Corporation suppliers manufacturers](https://x.com/RocketLab)
-- [Rocket Lab Corporation suppliers manufacturers](https://www.linkedin.com/company/rocket-lab-corp)
+- [Rocket Lab Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/Rocket_Lab)
+- [Rocket Lab Corporation suppliers manufacturers](https://finance.yahoo.com/quote/RKLB/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-16
+- **更新日期**: 2026-12-21

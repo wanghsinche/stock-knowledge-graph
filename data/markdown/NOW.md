@@ -3,8 +3,8 @@ ticker: NOW
 company: ServiceNow, Inc.
 sector: Technology
 industry: Software - Application
-extracted_at: 2026-12-15 12:26:18
-last_updated: 2026-12-15
+extracted_at: 2026-12-21 22:52:20
+last_updated: 2026-12-21
 ---
 
 # NOW - ServiceNow, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-15
 ## 基本信息
 
 - **所属行业**: Technology / Software - Application
-- **提取时间**: 2026-12-15 12:26:18
+- **提取时间**: 2026-12-21 22:52:20
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [ServiceNow, Inc. suppliers manufacturers](https://www.servicenow.com/company/supplier.html)
-- [ServiceNow, Inc. suppliers manufacturers](https://www.servicenow.com/uk/company/supplier.html)
+- [ServiceNow, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/ServiceNow)
+- [ServiceNow, Inc. suppliers manufacturers](https://finance.yahoo.com/quote/NOW/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-15
+- **更新日期**: 2026-12-21

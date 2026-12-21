@@ -3,8 +3,8 @@ ticker: NET
 company: Cloudflare, Inc.
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-16 07:35:43
-last_updated: 2026-12-16
+extracted_at: 2026-12-21 22:51:44
+last_updated: 2026-12-21
 ---
 
 # NET - Cloudflare, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-16
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-16 07:35:43
+- **提取时间**: 2026-12-21 22:51:44
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Cloudflare, Inc. suppliers manufacturers](https://www.bing.com/aclick?ld=e8RP-VNsDfmEyxetUXbt4BrjVUCUwcuO_ixXXKaHgQ8mXavj0HWNSVJX8WpeECVPw-oYRnCY3RJfnJ3jKKjBy4X2vtItptgvNJoqhAHiIXryIeZvFHvCUbu0wyL9mQrkRKehspS4yzB6sDDdgcTOSKXXT8gxEG_qwOTyCUpu1NI6KZhvQYPfR20ZU0Zl6h181BN7vdNw&u=aHR0cHMlM2ElMmYlMmZhZC5kb3VibGVjbGljay5uZXQlMmZzZWFyY2hhZHMlMmZsaW5rJTJmY2xpY2slM2ZsaWQlM2Q0MzcwMDA4MTY1NDE0ODg3MSUyNmRzX3Nfa3dnaWQlM2Q1ODcwMDAwODg2Mjk2MTgwMCUyNmRzX2FfY2lkJTNkNjk1OTkxNDc3NSUyNmRzX2FfY2FpZCUzZDIyMzUwNzA3NjgxJTI2ZHNfYV9hZ2lkJTNkMTc5NjU0NDE3OTk0JTI2ZHNfYV9saWQlM2Rrd2QtMTE3OTUxMzQxODIlMjYlMjZkc19lX2FkaWQlM2Q3ODQ3Nzg2NjE3MDc1MiUyNmRzX2VfdGFyZ2V0X2lkJTNka3dkLTc4NDc4MTYyMDE3MTY3JTNhbG9jLTE5MCUyNiUyNmRzX2VfbmV0d29yayUzZG8lMjZkc191cmxfdiUzZDIlMjZkc19kZXN0X3VybCUzZGh0dHBzJTNhJTJmJTJmd3d3LmNsb3VkZmxhcmUuY29tJTJmbHAlMmZkZyUyZnByb2R1Y3QlMmZjeWJlcnNlY3VyaXR5JTJmJTNmdXRtX21lZGl1bSUzZGNwYyUyNnV0bV9zb3VyY2UlM2RiaW5nJTI2dXRtX2NhbXBhaWduJTNkYW8tZnktYWNxLW5hbWVyX2VuLXNlY3VyZS1nZS10eHQtZ2VuZXJhbC1zZWN1cmUlMjZ1dG1fY29udGVudCUzZGN5YmVyX2N5YmVyX3NlY3VyaXR5JTI2Z2NsaWQlM2RiZDQyODdlMGFiOWUxOGQyMjk5OGVjYzI5NGQ5ZTJjNiUyNmdjbHNyYyUzZDNwLmRzJTI2JTI2dXRtX3Rlcm0lM2RjeWJlciUyNTIwc2VjdXJpdHklMjUyMGNvbXBhbnlfYmlfY21wLTQ5NDI3NzM0NF9hZGctMTI1NTY0MzY2OTg5NjgyOF9hZC03ODQ3Nzg2NjE3MDc1Ml9rd2QtNzg0NzgxNjIwMTcxNjclM2Fsb2MtMTkwX2Rldi1jX2V4dC1fcHJkLV9zaWctYmQ0Mjg3ZTBhYjllMThkMjI5OThlY2MyOTRkOWUyYzYlMjZtc2Nsa2lkJTNkYmQ0Mjg3ZTBhYjllMThkMjI5OThlY2MyOTRkOWUyYzY&rlid=bd4287e0ab9e18d22998ecc294d9e2c6)
+- [Cloudflare, Inc. suppliers manufacturers](https://www.cloudflare.com/)
 - [Cloudflare, Inc. suppliers manufacturers](https://csimarket.com/stocks/NET-Suppliers)
 
 ## 元数据
 
-- **更新日期**: 2026-12-16
+- **更新日期**: 2026-12-21

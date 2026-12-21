@@ -3,8 +3,8 @@ ticker: AMZN
 company: Amazon.com, Inc.
 sector: Consumer Cyclical
 industry: Internet Retail
-extracted_at: 2026-12-18 20:14:42
-last_updated: 2026-12-18
+extracted_at: 2026-12-21 22:47:36
+last_updated: 2026-12-21
 ---
 
 # AMZN - Amazon.com, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-18
 ## 基本信息
 
 - **所属行业**: Consumer Cyclical / Internet Retail
-- **提取时间**: 2026-12-18 20:14:42
+- **提取时间**: 2026-12-21 22:47:36
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Amazon.com, Inc. suppliers manufacturers](https://www.alibaba.com/)
-- [Amazon.com, Inc. suppliers manufacturers](https://brandregistry.amazon.de/ap/signin?openid.return_to=https://brandregistry.amazon.de/&openid.identity=http://specs.openid.net/auth/2.0/identifier_select&openid.assoc_handle=amzn_brand_desktop_de&openid.mode=checkid_setup&language=tr_TR&openid.claimed_id=http://specs.openid.net/auth/2.0/identifier_select&openid.ns=http://specs.openid.net/auth/2.0)
+- [Amazon.com, Inc. suppliers manufacturers](https://csimarket.com/stocks/AMZN-Suppliers)
+- [Amazon.com, Inc. suppliers manufacturers](https://supply.amazon.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-18
+- **更新日期**: 2026-12-21
