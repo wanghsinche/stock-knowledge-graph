@@ -3,8 +3,8 @@ ticker: GILD
 company: Gilead Sciences, Inc.
 sector: Healthcare
 industry: Drug Manufacturers - General
-extracted_at: 2026-12-09 01:35:39
-last_updated: 2026-12-09
+extracted_at: 2026-12-22 21:14:26
+last_updated: 2026-12-22
 ---
 
 # GILD - Gilead Sciences, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-09
 ## 基本信息
 
 - **所属行业**: Healthcare / Drug Manufacturers - General
-- **提取时间**: 2026-12-09 01:35:39
+- **提取时间**: 2026-12-22 21:14:26
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Gilead Sciences, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Gilead_Sciences)
-- [Gilead Sciences, Inc. suppliers manufacturers](https://ru.wikipedia.org/wiki/Gilead_Sciences)
+- [Gilead Sciences, Inc. suppliers manufacturers](https://www.gilead.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-09
+- **更新日期**: 2026-12-22
