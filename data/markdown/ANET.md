@@ -3,8 +3,8 @@ ticker: ANET
 company: Arista Networks, Inc.
 sector: Technology
 industry: Computer Hardware
-extracted_at: 2026-12-22 21:14:33
-last_updated: 2026-12-22
+extracted_at: 2026-12-23 21:04:21
+last_updated: 2026-12-23
 ---
 
 # ANET - Arista Networks, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-22
 ## 基本信息
 
 - **所属行业**: Technology / Computer Hardware
-- **提取时间**: 2026-12-22 21:14:33
+- **提取时间**: 2026-12-23 21:04:21
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-22
+- **更新日期**: 2026-12-23

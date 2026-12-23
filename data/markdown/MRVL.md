@@ -3,8 +3,8 @@ ticker: MRVL
 company: Marvell Technology, Inc.
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-22 21:11:15
-last_updated: 2026-12-22
+extracted_at: 2026-12-23 21:02:23
+last_updated: 2026-12-23
 ---
 
 # MRVL - Marvell Technology, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-22
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-22 21:11:15
+- **提取时间**: 2026-12-23 21:02:23
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-22
+- **更新日期**: 2026-12-23

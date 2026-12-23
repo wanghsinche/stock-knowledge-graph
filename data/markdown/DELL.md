@@ -3,8 +3,8 @@ ticker: DELL
 company: Dell Technologies Inc.
 sector: Technology
 industry: Computer Hardware
-extracted_at: 2026-12-22 21:12:55
-last_updated: 2026-12-22
+extracted_at: 2026-12-23 21:02:37
+last_updated: 2026-12-23
 ---
 
 # DELL - Dell Technologies Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-22
 ## 基本信息
 
 - **所属行业**: Technology / Computer Hardware
-- **提取时间**: 2026-12-22 21:12:55
+- **提取时间**: 2026-12-23 21:02:37
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Dell Technologies Inc. suppliers manufacturers](https://csimarket.com/stocks/DELL-Suppliers)
-- [Dell Technologies Inc. suppliers manufacturers](https://www.dell.com/en-us/legal/lp/dell-subprocessor-list)
+- [Dell Technologies Inc. suppliers manufacturers](https://wafergraph.com/company/dell)
 
 ## 元数据
 
-- **更新日期**: 2026-12-22
+- **更新日期**: 2026-12-23
