@@ -3,8 +3,8 @@ ticker: MP
 company: MP Materials Corp.
 sector: Basic Materials
 industry: Other Industrial Metals & Mining
-extracted_at: 2026-12-23 21:01:27
-last_updated: 2026-12-23
+extracted_at: 2026-12-24 21:00:24
+last_updated: 2026-12-24
 ---
 
 # MP - MP Materials Corp.
@@ -12,7 +12,7 @@ last_updated: 2026-12-23
 ## 基本信息
 
 - **所属行业**: Basic Materials / Other Industrial Metals & Mining
-- **提取时间**: 2026-12-23 21:01:27
+- **提取时间**: 2026-12-24 21:00:24
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-23
+- **更新日期**: 2026-12-24
