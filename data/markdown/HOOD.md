@@ -3,8 +3,8 @@ ticker: HOOD
 company: Robinhood Markets, Inc.
 sector: Financial Services
 industry: Capital Markets
-extracted_at: 2026-12-24 20:59:28
-last_updated: 2026-12-24
+extracted_at: 2026-12-25 21:02:15
+last_updated: 2026-12-25
 ---
 
 # HOOD - Robinhood Markets, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-24
 ## 基本信息
 
 - **所属行业**: Financial Services / Capital Markets
-- **提取时间**: 2026-12-24 20:59:28
+- **提取时间**: 2026-12-25 21:02:15
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-24
+- **更新日期**: 2026-12-25

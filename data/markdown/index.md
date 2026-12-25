@@ -1,6 +1,6 @@
 ---
 title: 股票知识图谱索引
-last_updated: 2026-12-24
+last_updated: 2026-12-25
 ---
 
 # 股票知识图谱索引
@@ -11,7 +11,7 @@ last_updated: 2026-12-24
 
 - **更新模式**: 活跃股票 + 关注列表
 - **跟踪股票数**: 51
-- **最后更新**: 2026-12-24 21:02:52
+- **最后更新**: 2026-12-25 21:05:06
 
 ## 股票列表
 
@@ -30,8 +30,8 @@ last_updated: 2026-12-24
 | GOOGL | Alphabet Inc. | Internet Content & Information | 0 |
 | AMZN | Amazon.com, Inc. | Internet Retail | 0 |
 | MSFT | Microsoft Corporation | Software - Infrastructure | 0 |
-| MSTR | Strategy Inc | Software - Application | 0 |
 | INTC | Intel Corporation | Semiconductors | 0 |
+| MSTR | Strategy Inc | Software - Application | 0 |
 | WMT | Walmart Inc. | Discount Stores | 0 |
 | PLTR | Palantir Technologies Inc. | Software - Infrastructure | 0 |
 | CRWV | CoreWeave, Inc. | Software - Infrastructure | 0 |
@@ -62,10 +62,10 @@ last_updated: 2026-12-24
 | UNH | UnitedHealth Group Incorporated | Healthcare Plans | 0 |
 | NBIS | NBIS | Internet Content & Information | 0 |
 | LRCX | Lam Research Corporation | Semiconductor Equipment & Materials | 0 |
-| BAC | Bank of America Corporation | Banks - Diversified | 0 |
 | JPM | JPMorgan Chase & Co. | Banks - Diversified | 0 |
-| KO | The Coca-Cola Company | Beverages - Non-Alcoholic | 0 |
+| BAC | Bank of America Corporation | Banks - Diversified | 0 |
 | GEV | GE Vernova Inc. | Specialty Industrial Machinery | 0 |
+| KO | The Coca-Cola Company | Beverages - Non-Alcoholic | 0 |
 | MA | Mastercard Incorporated | Credit Services | 0 |
 | CCJ | Cameco Corporation | Uranium | 0 |
 
