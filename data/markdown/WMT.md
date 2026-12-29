@@ -3,7 +3,7 @@ ticker: WMT
 company: Walmart Inc.
 sector: Consumer Defensive
 industry: Discount Stores
-extracted_at: 2026-12-29 00:23:20
+extracted_at: 2026-12-29 22:02:30
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Consumer Defensive / Discount Stores
-- **提取时间**: 2026-12-29 00:23:20
+- **提取时间**: 2026-12-29 22:02:30
 
 ## 产业链关系
 
@@ -31,8 +31,8 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Walmart Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Walmart)
-- [Walmart Inc. suppliers manufacturers](https://csimarket.com/stocks/suppliers_glance.php?code=WMT)
+- [Walmart Inc. suppliers manufacturers](https://corporate.walmart.com/askwalmart/suppliers)
+- [Walmart Inc. suppliers manufacturers](https://corporate.walmart.com/suppliers)
 
 ## 元数据
 

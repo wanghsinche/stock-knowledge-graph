@@ -3,8 +3,8 @@ ticker: USAR
 company: USA Rare Earth, Inc.
 sector: Basic Materials
 industry: Other Industrial Metals & Mining
-extracted_at: 2026-12-23 21:03:45
-last_updated: 2026-12-23
+extracted_at: 2026-12-29 22:03:54
+last_updated: 2026-12-29
 ---
 
 # USAR - USA Rare Earth, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-23
 ## 基本信息
 
 - **所属行业**: Basic Materials / Other Industrial Metals & Mining
-- **提取时间**: 2026-12-23 21:03:45
+- **提取时间**: 2026-12-29 22:03:54
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-23
+- **更新日期**: 2026-12-29

@@ -3,7 +3,7 @@ ticker: MSFT
 company: Microsoft Corporation
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-29 00:22:38
+extracted_at: 2026-12-29 21:58:56
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-29 00:22:38
+- **提取时间**: 2026-12-29 21:58:56
 
 ## 产业链关系
 

@@ -3,7 +3,7 @@ ticker: META
 company: Meta Platforms, Inc.
 sector: Communication Services
 industry: Internet Content & Information
-extracted_at: 2026-12-29 00:22:21
+extracted_at: 2026-12-29 21:59:27
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Communication Services / Internet Content & Information
-- **提取时间**: 2026-12-29 00:22:21
+- **提取时间**: 2026-12-29 21:59:27
 
 ## 产业链关系
 
@@ -32,7 +32,7 @@ _暂无数据_
 
 - 
 - [Meta Platforms, Inc. suppliers manufacturers](https://ru.wikipedia.org/wiki/Meta_Platforms)
-- [Meta Platforms, Inc. suppliers manufacturers](https://www.iux24.com/symbols/META/)
+- [Meta Platforms, Inc. suppliers manufacturers](https://sg.finance.yahoo.com/news/meta-platforms-inc-meta-important-120108470.html)
 
 ## 元数据
 

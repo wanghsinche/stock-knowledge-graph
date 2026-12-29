@@ -3,7 +3,7 @@ ticker: COST
 company: Costco Wholesale Corporation
 sector: Consumer Defensive
 industry: Discount Stores
-extracted_at: 2026-12-29 00:26:39
+extracted_at: 2026-12-29 22:03:24
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Consumer Defensive / Discount Stores
-- **提取时间**: 2026-12-29 00:26:39
+- **提取时间**: 2026-12-29 22:03:24
 
 ## 产业链关系
 

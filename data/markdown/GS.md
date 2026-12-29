@@ -3,8 +3,8 @@ ticker: GS
 company: The Goldman Sachs Group, Inc.
 sector: Financial Services
 industry: Capital Markets
-extracted_at: 2026-12-18 20:18:53
-last_updated: 2026-12-18
+extracted_at: 2026-12-29 22:04:13
+last_updated: 2026-12-29
 ---
 
 # GS - The Goldman Sachs Group, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-18
 ## 基本信息
 
 - **所属行业**: Financial Services / Capital Markets
-- **提取时间**: 2026-12-18 20:18:53
+- **提取时间**: 2026-12-29 22:04:13
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [The Goldman Sachs Group, Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Goldman_Sachs)
-- [The Goldman Sachs Group, Inc. suppliers manufacturers](https://www.marcus.com/)
+- [The Goldman Sachs Group, Inc. suppliers manufacturers](https://www.linkedin.com/company/the-goldman-sachs-group-inc)
 
 ## 元数据
 
-- **更新日期**: 2026-12-18
+- **更新日期**: 2026-12-29

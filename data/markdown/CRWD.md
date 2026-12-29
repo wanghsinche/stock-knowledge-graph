@@ -3,7 +3,7 @@ ticker: CRWD
 company: CrowdStrike Holdings, Inc.
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-29 00:26:30
+extracted_at: 2026-12-29 22:01:18
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-29 00:26:30
+- **提取时间**: 2026-12-29 22:01:18
 
 ## 产业链关系
 

@@ -3,7 +3,7 @@ ticker: ANT
 company: Anthropic, PBC Class A Common Stock
 sector: Technology
 industry: Software - Application
-extracted_at: 2026-12-29 00:21:25
+extracted_at: 2026-12-29 21:58:12
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Technology / Software - Application
-- **提取时间**: 2026-12-29 00:21:25
+- **提取时间**: 2026-12-29 21:58:12
 
 ## 产业链关系
 
@@ -31,8 +31,8 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Anthropic, PBC Class A Common Stock suppliers manufacturers](https://www.nasdaq.com/market-activity/stocks/ant)
-- [Anthropic, PBC Class A Common Stock suppliers manufacturers](https://www.anthropic.com/)
+- [Anthropic, PBC Class A Common Stock suppliers manufacturers](https://ipo.anthropic.com/documents/us/prospectus.pdf)
+- [Anthropic, PBC Class A Common Stock suppliers manufacturers](https://stockanalysis.com/stocks/ant/company/)
 
 ## 元数据
 

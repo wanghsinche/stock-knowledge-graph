@@ -3,7 +3,7 @@ ticker: MSTR
 company: Strategy Inc
 sector: Technology
 industry: Software - Application
-extracted_at: 2026-12-29 00:25:00
+extracted_at: 2026-12-29 22:01:48
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Technology / Software - Application
-- **提取时间**: 2026-12-29 00:25:00
+- **提取时间**: 2026-12-29 22:01:48
 
 ## 产业链关系
 

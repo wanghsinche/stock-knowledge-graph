@@ -3,7 +3,7 @@ ticker: NVDA
 company: NVIDIA Corporation
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-29 00:21:09
+extracted_at: 2026-12-29 21:58:05
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-29 00:21:09
+- **提取时间**: 2026-12-29 21:58:05
 
 ## 产业链关系
 

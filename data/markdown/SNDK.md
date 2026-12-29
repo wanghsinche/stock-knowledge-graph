@@ -3,7 +3,7 @@ ticker: SNDK
 company: Sandisk Corporation
 sector: Technology
 industry: Computer Hardware
-extracted_at: 2026-12-29 00:22:12
+extracted_at: 2026-12-29 21:58:41
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Technology / Computer Hardware
-- **提取时间**: 2026-12-29 00:22:12
+- **提取时间**: 2026-12-29 21:58:41
 
 ## 产业链关系
 

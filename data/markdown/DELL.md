@@ -3,7 +3,7 @@ ticker: DELL
 company: Dell Technologies Inc.
 sector: Technology
 industry: Computer Hardware
-extracted_at: 2026-12-29 00:25:24
+extracted_at: 2026-12-29 22:03:31
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Technology / Computer Hardware
-- **提取时间**: 2026-12-29 00:25:24
+- **提取时间**: 2026-12-29 22:03:31
 
 ## 产业链关系
 

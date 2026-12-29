@@ -3,7 +3,7 @@ ticker: AAPL
 company: Apple Inc.
 sector: Technology
 industry: Consumer Electronics
-extracted_at: 2026-12-29 00:21:46
+extracted_at: 2026-12-29 21:58:26
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Technology / Consumer Electronics
-- **提取时间**: 2026-12-29 00:21:46
+- **提取时间**: 2026-12-29 21:58:26
 
 ## 产业链关系
 

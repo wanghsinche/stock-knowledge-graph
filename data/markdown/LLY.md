@@ -3,7 +3,7 @@ ticker: LLY
 company: Eli Lilly and Company
 sector: Healthcare
 industry: Drug Manufacturers - General
-extracted_at: 2026-12-29 00:23:54
+extracted_at: 2026-12-29 22:00:39
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Healthcare / Drug Manufacturers - General
-- **提取时间**: 2026-12-29 00:23:54
+- **提取时间**: 2026-12-29 22:00:39
 
 ## 产业链关系
 

@@ -3,7 +3,7 @@ ticker: APP
 company: AppLovin Corporation
 sector: Communication Services
 industry: Advertising Agencies
-extracted_at: 2026-12-29 00:27:22
+extracted_at: 2026-12-29 22:02:15
 last_updated: 2026-12-29
 ---
 
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Communication Services / Advertising Agencies
-- **提取时间**: 2026-12-29 00:27:22
+- **提取时间**: 2026-12-29 22:02:15
 
 ## 产业链关系
 
