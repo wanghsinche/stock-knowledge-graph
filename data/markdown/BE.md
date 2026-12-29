@@ -3,8 +3,8 @@ ticker: BE
 company: Bloom Energy Corporation
 sector: Industrials
 industry: Electrical Equipment & Parts
-extracted_at: 2026-12-25 21:03:10
-last_updated: 2026-12-25
+extracted_at: 2026-12-29 00:26:46
+last_updated: 2026-12-29
 ---
 
 # BE - Bloom Energy Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-25
 ## 基本信息
 
 - **所属行业**: Industrials / Electrical Equipment & Parts
-- **提取时间**: 2026-12-25 21:03:10
+- **提取时间**: 2026-12-29 00:26:46
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Bloom Energy Corporation suppliers manufacturers](https://explore.nemo.money/en/stocks/BE)
-- [Bloom Energy Corporation suppliers manufacturers](https://companiesmarketcap.com/bloom-energy/overview/)
+- [Bloom Energy Corporation suppliers manufacturers](https://www.petrochemical.com/suppliers/bloom-energy-corporation)
+- [Bloom Energy Corporation suppliers manufacturers](https://www.tradesparq.com/sitemap/company/supplier/bloom-energy-corporation/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-25
+- **更新日期**: 2026-12-29

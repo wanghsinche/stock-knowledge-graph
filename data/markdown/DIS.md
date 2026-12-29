@@ -3,8 +3,8 @@ ticker: DIS
 company: The Walt Disney Company
 sector: Communication Services
 industry: Entertainment
-extracted_at: 2026-12-23 21:03:14
-last_updated: 2026-12-23
+extracted_at: 2026-12-29 00:27:50
+last_updated: 2026-12-29
 ---
 
 # DIS - The Walt Disney Company
@@ -12,7 +12,7 @@ last_updated: 2026-12-23
 ## 基本信息
 
 - **所属行业**: Communication Services / Entertainment
-- **提取时间**: 2026-12-23 21:03:14
+- **提取时间**: 2026-12-29 00:27:50
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-23
+- **更新日期**: 2026-12-29
