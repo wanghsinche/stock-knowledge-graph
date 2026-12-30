@@ -3,8 +3,8 @@ ticker: TXN
 company: Texas Instruments Incorporated
 sector: Technology
 industry: Semiconductors
-extracted_at: 2026-12-18 20:22:17
-last_updated: 2026-12-18
+extracted_at: 2026-12-30 21:49:53
+last_updated: 2026-12-30
 ---
 
 # TXN - Texas Instruments Incorporated
@@ -12,7 +12,7 @@ last_updated: 2026-12-18
 ## 基本信息
 
 - **所属行业**: Technology / Semiconductors
-- **提取时间**: 2026-12-18 20:22:17
+- **提取时间**: 2026-12-30 21:49:53
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Texas Instruments Incorporated suppliers manufacturers](https://en.wikipedia.org/wiki/Texas_Instruments)
-- [Texas Instruments Incorporated suppliers manufacturers](https://finance.yahoo.com/quote/TXN/)
+- [Texas Instruments Incorporated suppliers manufacturers](https://www.ti.com/en-us/support/faqs/purchasing-online/authorized-distributors)
+- [Texas Instruments Incorporated suppliers manufacturers](https://csimarket.com/stocks/TXN-Suppliers)
 
 ## 元数据
 
-- **更新日期**: 2026-12-18
+- **更新日期**: 2026-12-30

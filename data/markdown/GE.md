@@ -3,8 +3,8 @@ ticker: GE
 company: GE Aerospace
 sector: Industrials
 industry: Aerospace & Defense
-extracted_at: 2026-12-29 22:04:03
-last_updated: 2026-12-29
+extracted_at: 2026-12-30 21:49:25
+last_updated: 2026-12-30
 ---
 
 # GE - GE Aerospace
@@ -12,7 +12,7 @@ last_updated: 2026-12-29
 ## 基本信息
 
 - **所属行业**: Industrials / Aerospace & Defense
-- **提取时间**: 2026-12-29 22:04:03
+- **提取时间**: 2026-12-30 21:49:25
 
 ## 产业链关系
 
@@ -36,4 +36,4 @@ _暂无数据_
 
 ## 元数据
 
-- **更新日期**: 2026-12-29
+- **更新日期**: 2026-12-30
