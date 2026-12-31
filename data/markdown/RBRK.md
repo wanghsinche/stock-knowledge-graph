@@ -3,8 +3,8 @@ ticker: RBRK
 company: RBRK
 sector: Technology
 industry: Software - Infrastructure
-extracted_at: 2026-12-30 21:49:34
-last_updated: 2026-12-30
+extracted_at: 2026-12-31 21:44:13
+last_updated: 2026-12-31
 ---
 
 # RBRK - RBRK
@@ -12,7 +12,7 @@ last_updated: 2026-12-30
 ## 基本信息
 
 - **所属行业**: Technology / Software - Infrastructure
-- **提取时间**: 2026-12-30 21:49:34
+- **提取时间**: 2026-12-31 21:44:13
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [RBRK suppliers manufacturers](https://en.wikipedia.org/wiki/Rubrik)
-- [RBRK suppliers manufacturers](https://finance.yahoo.com/quote/RBRK/profile/?fr=sycsrp_catchall)
+- [RBRK suppliers manufacturers](https://fynov.org/atlas/RBRK/suppliers)
+- [RBRK suppliers manufacturers](https://www.acemarketmap.com/company/rbrk-rubrik/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-30
+- **更新日期**: 2026-12-31

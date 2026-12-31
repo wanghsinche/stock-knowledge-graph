@@ -3,8 +3,8 @@ ticker: FCX
 company: Freeport-McMoRan Inc.
 sector: Basic Materials
 industry: Copper
-extracted_at: 2026-09-10 18:53:38
-last_updated: 2026-09-10
+extracted_at: 2026-12-31 21:41:48
+last_updated: 2026-12-31
 ---
 
 # FCX - Freeport-McMoRan Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-09-10
 ## 基本信息
 
 - **所属行业**: Basic Materials / Copper
-- **提取时间**: 2026-09-10 18:53:38
+- **提取时间**: 2026-12-31 21:41:48
 
 ## 产业链关系
 
@@ -30,10 +30,10 @@ _暂无数据_
 
 ## 数据来源
 
-- [Freeport-McMoRan](https://en.wikipedia.org/wiki/Freeport-McMoRan_Inc.)
-- [Freeport-McMoRan Inc. suppliers manufacturers](https://fcx.com/)
-- [Freeport-McMoRan Inc. suppliers manufacturers](https://www.importyeti.com/company/freeport-mcmoran-morenci)
+- 
+- [Freeport-McMoRan Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Freeport-McMoRan)
+- [Freeport-McMoRan Inc. suppliers manufacturers](https://www.fcx.com/suppliers/overview)
 
 ## 元数据
 
-- **更新日期**: 2026-09-10
+- **更新日期**: 2026-12-31
