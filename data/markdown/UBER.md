@@ -3,8 +3,8 @@ ticker: UBER
 company: Uber Technologies, Inc.
 sector: Technology
 industry: Software - Application
-extracted_at: 2026-12-31 21:45:13
-last_updated: 2026-12-31
+extracted_at: 2027-01-01 22:00:10
+last_updated: 2027-01-01
 ---
 
 # UBER - Uber Technologies, Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-31
 ## 基本信息
 
 - **所属行业**: Technology / Software - Application
-- **提取时间**: 2026-12-31 21:45:13
+- **提取时间**: 2027-01-01 22:00:10
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Uber Technologies, Inc. suppliers manufacturers](https://www.uber.com/us/en/suppliers/)
-- [Uber Technologies, Inc. suppliers manufacturers](https://macroplane.com/companies/UBER/suppliers)
+- [Uber Technologies, Inc. suppliers manufacturers](https://www.tradingview.com/symbols/NYSE-UBER/)
+- [Uber Technologies, Inc. suppliers manufacturers](https://investor.uber.com/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-31
+- **更新日期**: 2027-01-01

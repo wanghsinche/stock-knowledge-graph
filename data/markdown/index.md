@@ -1,6 +1,6 @@
 ---
 title: 股票知识图谱索引
-last_updated: 2026-12-31
+last_updated: 2027-01-01
 ---
 
 # 股票知识图谱索引
@@ -11,7 +11,7 @@ last_updated: 2026-12-31
 
 - **更新模式**: 活跃股票 + 关注列表
 - **跟踪股票数**: 52
-- **最后更新**: 2026-12-31 21:45:38
+- **最后更新**: 2027-01-01 22:00:37
 
 ## 股票列表
 
@@ -19,7 +19,7 @@ last_updated: 2026-12-31
 |---------|---------|------|--------|
 | NVDA | NVIDIA Corporation | Semiconductors | 0 |
 | MU | Micron Technology, Inc. | Semiconductors | 0 |
-| ANT | Anthropic, PBC | Software - Application | 0 |
+| ANT | Anthropic, PBC Class A Common Stock | Software - Application | 0 |
 | META | Meta Platforms, Inc. | Internet Content & Information | 0 |
 | TSLA | Tesla, Inc. | Auto Manufacturers | 0 |
 | AAPL | Apple Inc. | Consumer Electronics | 0 |
@@ -40,29 +40,29 @@ last_updated: 2026-12-31
 | CVX | Chevron Corporation | Oil & Gas Integrated | 0 |
 | MSTR | Strategy Inc | Software - Application | 0 |
 | MA | Mastercard Incorporated | Credit Services | 0 |
-| FCX | Freeport-McMoRan Inc. | Copper | 0 |
 | LLY | Eli Lilly and Company | Drug Manufacturers - General | 0 |
+| FCX | Freeport-McMoRan Inc. | Copper | 0 |
 | CRWD | CrowdStrike Holdings, Inc. | Software - Infrastructure | 0 |
 | ORCL | Oracle Corporation | Software - Infrastructure | 0 |
 | MRVL | Marvell Technology, Inc. | Semiconductors | 0 |
 | NFLX | Netflix, Inc. | Entertainment | 0 |
+| JPM | JPMorgan Chase & Co. | Banks - Diversified | 0 |
 | LITE | Lumentum Holdings Inc. | Communication Equipment | 0 |
 | WDC | Western Digital Corporation | Computer Hardware | 0 |
-| JPM | JPMorgan Chase & Co. | Banks - Diversified | 0 |
 | AMAT | Applied Materials, Inc. | Semiconductor Equipment & Materials | 0 |
 | LRCX | Lam Research Corporation | Semiconductor Equipment & Materials | 0 |
 | STX | Seagate Technology Holdings plc | Computer Hardware | 0 |
 | APP | AppLovin Corporation | Advertising Agencies | 0 |
 | DELL | Dell Technologies Inc. | Computer Hardware | 0 |
-| WMT | Walmart Inc. | Discount Stores | 0 |
 | CRWV | CoreWeave, Inc. | Software - Infrastructure | 0 |
+| WMT | Walmart Inc. | Discount Stores | 0 |
 | NOW | ServiceNow, Inc. | Software - Application | 0 |
 | MRNA | Moderna, Inc. | Biotechnology | 0 |
 | RBRK | RBRK | Software - Infrastructure | 0 |
 | SNOW | Snowflake Inc. | Software - Application | 0 |
+| GE | GE Aerospace | Aerospace & Defense | 0 |
 | UNH | UnitedHealth Group Incorporated | Healthcare Plans | 0 |
 | GEV | GE Vernova Inc. | Specialty Industrial Machinery | 0 |
-| GE | GE Aerospace | Aerospace & Defense | 0 |
 | JNJ | Johnson & Johnson | Drug Manufacturers - General | 0 |
 | DDOG | Datadog, Inc. | Software - Application | 0 |
 | UBER | Uber Technologies, Inc. | Software - Application | 0 |

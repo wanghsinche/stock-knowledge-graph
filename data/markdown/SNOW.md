@@ -3,8 +3,8 @@ ticker: SNOW
 company: Snowflake Inc.
 sector: Technology
 industry: Software - Application
-extracted_at: 2026-12-31 21:44:23
-last_updated: 2026-12-31
+extracted_at: 2027-01-01 21:59:19
+last_updated: 2027-01-01
 ---
 
 # SNOW - Snowflake Inc.
@@ -12,7 +12,7 @@ last_updated: 2026-12-31
 ## 基本信息
 
 - **所属行业**: Technology / Software - Application
-- **提取时间**: 2026-12-31 21:44:23
+- **提取时间**: 2027-01-01 21:59:19
 
 ## 产业链关系
 
@@ -32,8 +32,8 @@ _暂无数据_
 
 - 
 - [Snowflake Inc. suppliers manufacturers](https://en.wikipedia.org/wiki/Snowflake_Inc.)
-- [Snowflake Inc. suppliers manufacturers](https://www.snowflake.com/en/why-snowflake/partners/)
+- [Snowflake Inc. suppliers manufacturers](https://www.snowflake.com/en/why-snowflake/partners/all-partners/)
 
 ## 元数据
 
-- **更新日期**: 2026-12-31
+- **更新日期**: 2027-01-01

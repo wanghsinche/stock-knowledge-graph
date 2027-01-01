@@ -3,8 +3,8 @@ ticker: CVX
 company: Chevron Corporation
 sector: Energy
 industry: Oil & Gas Integrated
-extracted_at: 2026-12-31 21:41:24
-last_updated: 2026-12-31
+extracted_at: 2027-01-01 21:55:59
+last_updated: 2027-01-01
 ---
 
 # CVX - Chevron Corporation
@@ -12,7 +12,7 @@ last_updated: 2026-12-31
 ## 基本信息
 
 - **所属行业**: Energy / Oil & Gas Integrated
-- **提取时间**: 2026-12-31 21:41:24
+- **提取时间**: 2027-01-01 21:55:59
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Chevron Corporation suppliers manufacturers](https://stationsupport.chevron.com/s/article/Chevron-Approved-Vendor-List)
-- [Chevron Corporation suppliers manufacturers](https://csimarket.com/stocks/CVX-Suppliers)
+- [Chevron Corporation suppliers manufacturers](https://en.wikipedia.org/wiki/Chevron_Corporation)
+- [Chevron Corporation suppliers manufacturers](https://ru.wikipedia.org/wiki/Chevron)
 
 ## 元数据
 
-- **更新日期**: 2026-12-31
+- **更新日期**: 2027-01-01

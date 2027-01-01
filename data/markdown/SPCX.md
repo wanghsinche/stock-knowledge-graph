@@ -3,8 +3,8 @@ ticker: SPCX
 company: Space Exploration Technologies Corp.
 sector: Industrials
 industry: Aerospace & Defense
-extracted_at: 2026-12-31 21:39:39
-last_updated: 2026-12-31
+extracted_at: 2027-01-01 21:53:53
+last_updated: 2027-01-01
 ---
 
 # SPCX - Space Exploration Technologies Corp.
@@ -12,7 +12,7 @@ last_updated: 2026-12-31
 ## 基本信息
 
 - **所属行业**: Industrials / Aerospace & Defense
-- **提取时间**: 2026-12-31 21:39:39
+- **提取时间**: 2027-01-01 21:53:53
 
 ## 产业链关系
 
@@ -31,9 +31,9 @@ _暂无数据_
 ## 数据来源
 
 - 
-- [Space Exploration Technologies Corp. suppliers manufacturers](https://dividendchase.com/blogs/dividend-research-articles/spacex-s-15-key-suppliers)
-- [Space Exploration Technologies Corp. suppliers manufacturers](https://spaceexplorationtechnologies.com/)
+- [Space Exploration Technologies Corp. suppliers manufacturers](https://en.wikipedia.org/wiki/SpaceX)
+- [Space Exploration Technologies Corp. suppliers manufacturers](https://www.spacex.com/supplier)
 
 ## 元数据
 
-- **更新日期**: 2026-12-31
+- **更新日期**: 2027-01-01
